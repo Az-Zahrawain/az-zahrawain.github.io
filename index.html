@@ -115,6 +115,20 @@
     .trust-item span { color: var(--muted); font-size: .78rem; }
     /* End Trust Section */
 
+    /* Start About Us Section */
+    .about-section { background: var(--cream); }
+    .about-panel { position: relative; overflow: hidden; padding: clamp(1.6rem, 4vw, 3rem); color: var(--white); background: linear-gradient(135deg, var(--sage-dark), var(--sage)); border-radius: 18px; box-shadow: var(--shadow); }
+    .about-panel::after { content: ""; position: absolute; width: 230px; height: 230px; right: -90px; top: -90px; border: 1px solid rgba(244,229,165,.35); border-radius: 50%; box-shadow: 0 0 0 22px rgba(244,229,165,.06), 0 0 0 46px rgba(244,229,165,.04); pointer-events: none; }
+    .about-kicker { color: var(--gold-light); font-size: .78rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    .about-panel h2 { margin: .55rem 0 .85rem; color: var(--white); }
+    .about-panel .about-lead { max-width: 700px; margin-bottom: 1.5rem; color: rgba(255,255,255,.84); }
+    .about-point { height: 100%; padding: 1.1rem; background: rgba(255,255,255,.09); border: 1px solid rgba(244,229,165,.2); border-radius: 12px; }
+    .about-point i { margin-bottom: .65rem; color: var(--gold-light); font-size: 1.25rem; }
+    .about-point h3 { margin-bottom: .35rem; color: var(--white); font-size: 1rem; font-weight: 800; }
+    .about-point p { margin: 0; color: rgba(255,255,255,.76); font-size: .82rem; line-height: 1.55; }
+    /* End About Us Section */
+
+
     /* Start Programs Section */
     .section-pad { padding: 6rem 0; }
     .section-kicker { color: var(--sage); font-size: .78rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
@@ -148,6 +162,21 @@
     .video-player iframe { border: 0; }
     .video-caption { margin: .8rem 0 0; color: var(--muted); font-size: .78rem; text-align: center; }
     /* End Tutors & Video Section */
+
+    /* Start FAQ Section */
+    .faq-section { background: var(--cream); }
+    .faq-heading { max-width: 720px; margin: 0 auto 2rem; text-align: center; }
+    .faq-heading h2 { margin: .55rem 0 .65rem; }
+    .faq-heading p { max-width: 650px; margin: 0 auto; color: var(--muted); }
+    .faq-accordion { max-width: 860px; margin: 0 auto; }
+    .faq-accordion .accordion-item { margin-bottom: .8rem; background: var(--white); border: 1px solid rgba(30,70,32,.14); border-radius: 12px; overflow: hidden; box-shadow: 0 6px 18px rgba(18,49,23,.05); }
+    .faq-accordion .accordion-button { padding: 1.1rem 1.25rem; color: var(--sage-dark); background: var(--white); font-family: "Montserrat", sans-serif; font-size: .98rem; font-weight: 700; box-shadow: none; }
+    .faq-accordion .accordion-button:not(.collapsed) { color: var(--white); background: var(--sage); }
+    .faq-accordion .accordion-button::after { filter: none; }
+    .faq-accordion .accordion-button:not(.collapsed)::after { filter: brightness(0) invert(1); }
+    .faq-accordion .accordion-body { padding: 1rem 1.25rem 1.2rem; color: var(--muted); background: var(--cream); font-size: .92rem; }
+    /* End FAQ Section */
+
 
     /* Start CTA Section */
     .cta-section { padding: 4.5rem 0; color: var(--white); background: var(--sage); }
@@ -187,30 +216,6 @@
       .tutor-grid { grid-template-columns: 1fr; }
       .video-player { margin-top: .5rem; }
     }
-
-    @media (max-width: 575.98px) {
-      .hero-content { padding: 3.25rem .75rem 4.5rem; }
-      .hero .eyebrow {
-        display: block;
-        max-width: 100%;
-        overflow: hidden;
-        white-space: nowrap;
-        font-size: clamp(.62rem, 2.8vw, .75rem);
-        letter-spacing: .08em;
-        line-height: 1.35;
-      }
-      .hero h1 {
-        margin: .85rem 0 1rem;
-        font-size: clamp(2rem, 9vw, 2.85rem);
-        line-height: 1.12;
-      }
-      .hero-lead {
-        max-width: 34rem;
-        margin-bottom: 0;
-        font-size: .98rem;
-        line-height: 1.65;
-      }
-    }
   </style>
 </head>
 <body>
@@ -222,9 +227,10 @@
       <div class="collapse navbar-collapse" id="mainNav">
         <ul class="navbar-nav ms-auto align-items-lg-center">
           <li class="nav-item"><a class="nav-link" href="#programs">Programs</a></li>
-          <li class="nav-item"><a class="nav-link" href="#why-az-zahrawain">Why Az-Zahrawain</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
           <li class="nav-item"><a class="nav-link" href="#tutors">Tutors</a></li>
           <li class="nav-item"><a class="nav-link" href="blog.html">Media Library</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
           <li class="nav-item ms-lg-2 mt-2 mt-lg-0"><a class="btn btn-gold px-3 py-2" href="register.html">Book Your Free Trial</a></li>
         </ul>
@@ -270,6 +276,24 @@
     </div>
   </section>
   <!-- End Trust Section -->
+
+
+  <!-- Start About Us Section -->
+  <section class="section-pad about-section" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="about-panel">
+        <div class="about-kicker">About Az-Zahrawain Academy</div>
+        <h2 id="about-title">A gentle, confident path to learning the Quran</h2>
+        <p class="about-lead">Our mission is to help Muslims around the world build a lasting relationship with the Quran and Arabic through authentic, encouraging online education. Every lesson is designed to meet the learner with patience, clarity, and care.</p>
+        <div class="row g-3">
+          <div class="col-md-4"><article class="about-point"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i><h3>Qualified guidance</h3><p>Learn through gentle 1-on-1 instruction with Al-Azhar certified tutors who understand how to support children, youth, and adults.</p></article></div>
+          <div class="col-md-4"><article class="about-point"><i class="fa-solid fa-heart" aria-hidden="true"></i><h3>Personal and nurturing</h3><p>We create a welcoming space where learners can ask questions, practice without pressure, and grow in confidence at their own pace.</p></article></div>
+          <div class="col-md-4"><article class="about-point"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i><h3>Family-friendly scheduling</h3><p>Flexible online times across US and EU time zones make it easier for families to build a consistent learning routine.</p></article></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End About Us Section -->
 
   <!-- Start Programs Section -->
   <section class="section-pad" id="programs">
@@ -332,6 +356,41 @@
   </section>
   <!-- End Our Tutors Section -->
 
+
+  <!-- Start FAQ Section -->
+  <section class="section-pad faq-section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="faq-heading">
+        <div class="section-kicker">Questions, answered clearly</div>
+        <h2 id="faq-title">Frequently Asked Questions</h2>
+        <p>Everything you need to know before beginning your Quran learning journey with Az-Zahrawain Academy.</p>
+      </div>
+      <div class="accordion faq-accordion" id="faqAccordion">
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="faq-heading-1"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq-answer-1" aria-expanded="true" aria-controls="faq-answer-1">How does the 100% free trial lesson work?</button></h3>
+          <div id="faq-answer-1" class="accordion-collapse collapse show" aria-labelledby="faq-heading-1" data-bs-parent="#faqAccordion"><div class="accordion-body">Choose a convenient time through our registration form, meet your tutor online, and experience a friendly personalized lesson. The trial is 100% free, with no credit card required and no obligation to continue.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="faq-heading-2"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-answer-2" aria-expanded="false" aria-controls="faq-answer-2">Are the classes live and personalized for all ages?</button></h3>
+          <div id="faq-answer-2" class="accordion-collapse collapse" aria-labelledby="faq-heading-2" data-bs-parent="#faqAccordion"><div class="accordion-body">Yes. Every class is live, one-to-one, and tailored to the learner’s level and goals. We welcome children, youth, and adults with age-appropriate Quran, Tajweed, memorization, Arabic, and Islamic studies lessons.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="faq-heading-3"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-answer-3" aria-expanded="false" aria-controls="faq-answer-3">Which platforms are used for online classes?</button></h3>
+          <div id="faq-answer-3" class="accordion-collapse collapse" aria-labelledby="faq-heading-3" data-bs-parent="#faqAccordion"><div class="accordion-body">Lessons take place through Zoom or Google Meet. Tutors can use screen sharing and other interactive features to make recitation practice, Tajweed explanations, and learning materials easy to follow.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="faq-heading-4"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-answer-4" aria-expanded="false" aria-controls="faq-answer-4">Can I choose a flexible time, and are makeup classes available?</button></h3>
+          <div id="faq-answer-4" class="accordion-collapse collapse" aria-labelledby="faq-heading-4" data-bs-parent="#faqAccordion"><div class="accordion-body">We schedule lessons around families across US and EU time zones whenever possible. If a scheduled class is missed with appropriate notice, we work with the family to arrange a suitable makeup class subject to tutor availability.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="faq-heading-5"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-answer-5" aria-expanded="false" aria-controls="faq-answer-5">Are both male and female Al-Azhar certified tutors available?</button></h3>
+          <div id="faq-answer-5" class="accordion-collapse collapse" aria-labelledby="faq-heading-5" data-bs-parent="#faqAccordion"><div class="accordion-body">Yes. We offer both male and female tutors with Al-Azhar qualifications and carefully match learners according to their preferences, goals, age, and availability.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End FAQ Section -->
+
   <!-- Start CTA Section -->
   <section class="cta-section text-center" id="contact">
     <div class="container"><h2>Give yourself or your loved ones a confident start with the Quran.</h2><p>Book a friendly, no-pressure trial lesson and discover the right learning path for your family.</p><a class="btn btn-gold btn-lg px-4 py-3" href="register.html">Book Your Free Trial <i class="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i></a></div>
@@ -339,35 +398,17 @@
   <!-- End CTA Section -->
 
   <!-- Start Footer -->
-<footer>
-  <div class="container">
-    <div class="row g-4">
-      <div class="col-lg-5">
-        <h3><span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-star-and-crescent"></i></span>Az-Zahrawain Academy</h3>
-        <p class="mt-3 mb-0">Helping children and families grow closer to the Quran, wherever they live.</p>
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5"><h3><span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-star-and-crescent"></i></span>Az-Zahrawain Academy</h3><p class="mt-3 mb-0">Helping children and families grow closer to the Quran, wherever they live.</p></div>
+        <div class="col-6 col-lg-3"><h4>Explore</h4><ul><li><a href="#programs">Programs</a></li><li><a href="#why-az-zahrawain">Why Az-Zahrawain</a></li><li><a href="register.html">Free Trial</a></li></ul></div>
+        <div class="col-6 col-lg-4"><h4>Connect</h4><p class="mb-2"><a href="mailto:azzahrawain.academy@gmail.com">azzahrawain.academy@gmail.com</a></p><a class="social-link" href="#contact" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a class="social-link" href="#contact" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a class="social-link" href="#contact" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></div>
       </div>
-      <div class="col-6 col-lg-3">
-        <h4>Explore</h4>
-        <ul>
-          <li><a href="#programs">Programs</a></li>
-          <li><a href="#why-az-zahrawain">Why Az-Zahrawain</a></li>
-          <li><a href="register.html">Free Trial</a></li>
-        </ul>
-      </div>
-      <div class="col-6 col-lg-4">
-        <h4>Connect</h4>
-        <p class="mb-2">
-          <a href="https://wa.me/201110467123?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%B1%D8%A7%D9%85%20%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A7%D9%88%D9%8A%D9%86" target="_blank" rel="noopener noreferrer">📱 +20 111 046 7123</a>
-        </p>
-        <a class="social-link" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
-        <a class="social-link" href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
-        <a class="social-link" href="#" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
-      </div>
+      <div class="copyright">© 2026 Az-Zahrawain Academy. All rights reserved.</div>
     </div>
-    <div class="copyright">© 2026 Az-Zahrawain Academy. All rights reserved.</div>
-  </div>
-</footer>
-<!-- End Footer -->
+  </footer>
+  <!-- End Footer -->
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>

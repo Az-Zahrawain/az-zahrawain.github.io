@@ -72,8 +72,39 @@
     .consent a { color: var(--sage); font-weight: 700; }
     .submit-button { width: 100%; padding: .9rem 1rem; font-size: 1rem; }
     .privacy-note { margin-top: .85rem; color: var(--muted); text-align: center; font-size: .75rem; }
+    .policy-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem .85rem; margin-top: .75rem; font-size: .72rem; }
+    .policy-links a { color: var(--sage); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
     .alert { border: 0; border-radius: 10px; }
     /* End Registration Section */
+
+
+
+    /* Start Refactored Navigation */
+    .navbar .dropdown-menu { min-width: 14rem; padding: .55rem; margin-top: .55rem; background: var(--white); border: 1px solid rgba(212,175,55,.25); border-radius: 12px; box-shadow: 0 14px 32px rgba(18,49,23,.15); }
+    .navbar .dropdown-item { padding: .58rem .75rem; color: var(--ink); border-radius: 8px; font-size: .84rem; font-weight: 600; }
+    .navbar .dropdown-item:hover, .navbar .dropdown-item:focus { color: var(--sage); background: var(--sage-soft); }
+    @media (min-width: 992px) { .navbar .dropdown:hover > .dropdown-menu { display: block; animation: navDropIn .18s ease-out; } }
+    @keyframes navDropIn { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: translateY(0); } }
+    @media (max-width: 991.98px) { .navbar .dropdown-menu { margin: .2rem 0 .45rem; border: 0; box-shadow: none; background: rgba(255,255,255,.08); } .navbar .dropdown-item { color: rgba(255,255,255,.84); } .navbar .dropdown-item:hover, .navbar .dropdown-item:focus { color: var(--gold-light); background: rgba(255,255,255,.08); } }
+    /* End Refactored Navigation */
+
+    /* Start Registration Pricing Preview */
+    .pricing-preview { padding: 4rem 0; background: var(--cream-deep); }
+    .pricing-preview-heading { max-width: 720px; margin: 0 auto 1.8rem; text-align: center; }
+    .pricing-preview-heading h2 { margin: .55rem 0 .65rem; font-size: clamp(1.65rem, 3vw, 2.35rem); }
+    .pricing-preview-heading p { margin: 0; color: var(--muted); font-size: .9rem; }
+    .preview-starting { display: inline-block; padding: .38rem .75rem; margin-top: 1rem; color: #0F172A; background: var(--gold-light); border-radius: 999px; font-size: .72rem; font-weight: 800; }
+    .preview-plan { height: 100%; padding: 1.25rem; background: var(--white); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 8px 22px rgba(15,23,42,.05); }
+    .preview-plan.featured { border: 2px solid var(--gold); }
+    .preview-plan h3 { margin: 0 0 .3rem; color: var(--sage); font-size: 1.05rem; }
+    .preview-price { color: var(--sage); font-family: "Cinzel", serif; font-size: 1.35rem; font-weight: 800; }
+    .preview-plan p { margin: .3rem 0 .9rem; color: var(--muted); font-size: .76rem; }
+    .preview-plan ul { padding: 0; margin: 0; list-style: none; color: var(--muted); font-size: .75rem; }
+    .preview-plan li { margin: .35rem 0; }
+    .preview-plan li i { margin-right: .35rem; color: var(--sage); }
+    .preview-guarantee { margin: 1.35rem 0 0; color: var(--sage); font-size: .76rem; font-weight: 800; text-align: center; }
+    @media (max-width: 575.98px) { .pricing-preview { padding: 3.5rem 0; } }
+    /* End Registration Pricing Preview */
 
     /* Start Trust Sidebar */
     .trust-sidebar { position: sticky; top: 95px; }
@@ -87,6 +118,13 @@
     .benefit i { width: 18px; margin-top: .25rem; color: var(--sage); }
     /* End Trust Sidebar */
 
+
+    /* Start Form Submission Feedback */
+    .confirmation-quote { padding: .9rem 1rem; margin: 1rem 0; color: var(--sage-dark); background: var(--sage-soft); border-left: 4px solid var(--gold); border-radius: 8px; font-family: "Inter", sans-serif; font-size: .9rem; font-style: italic; }
+    .confirmation-message { padding: 1rem 1.1rem; color: var(--sage-dark); background: var(--sage-soft); border-left: 4px solid var(--gold); border-radius: 10px; font-family: "Inter", sans-serif; font-size: .98rem; line-height: 1.75; }
+    .modal-content { border-radius: 18px; }
+    /* End Form Submission Feedback */
+
     /* Start Footer */
     footer { padding: 3rem 0 1.4rem; color: rgba(255,255,255,.74); background: var(--sage-dark); }
     footer h3, footer h4 { color: var(--white); }
@@ -98,7 +136,7 @@
     /* End Footer */
 
     @media (max-width: 991.98px) { .trust-sidebar { position: static; margin-bottom: 1.5rem; } }
-    @media (max-width: 575.98px) { .page-hero { padding: 4.3rem 0 6rem; } .option-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 575.98px) { .page-hero { padding: 4.3rem 0 6rem; } .option-grid { grid-template-columns: 1fr; } .policy-links { align-items: center; flex-direction: column; } }
   </style>
 </head>
 <body>
@@ -109,12 +147,15 @@
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
       <div class="collapse navbar-collapse" id="mainNav">
         <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="index.html#about" id="aboutMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">About</a>
+            <ul class="dropdown-menu" aria-labelledby="aboutMenu"><li><a class="dropdown-item" href="index.html#about">About Us</a></li><li><a class="dropdown-item" href="index.html#tutors">Our Tutors</a></li></ul>
+          </li>
           <li class="nav-item"><a class="nav-link" href="index.html#programs">Programs</a></li>
-          <li class="nav-item"><a class="nav-link" href="index.html#why-az-zahrawain">Why Az-Zahrawain</a></li>
-          <li class="nav-item"><a class="nav-link" href="index.html#tutors">Tutors</a></li>
-          <li class="nav-item"><a class="nav-link" href="blog.html">Media Library</a></li>
+          <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="blog.html" id="resourcesMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">Resources</a>
+            <ul class="dropdown-menu" aria-labelledby="resourcesMenu"><li><a class="dropdown-item" href="blog.html">Blog</a></li><li><a class="dropdown-item" href="blog.html">Media Library</a></li><li><a class="dropdown-item" href="index.html#faq">FAQ</a></li></ul>
+          </li>
           <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
-          <li class="nav-item ms-lg-2 mt-2 mt-lg-0"><a class="btn btn-gold px-3 py-2" href="register.html" aria-current="page">Book Your Free Trial</a></li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0"><a class="btn btn-gold px-3 py-2" href="register.html">Book Free Trial</a></li>
         </ul>
       </div>
     </div>
@@ -130,6 +171,21 @@
     </div>
   </header>
   <!-- End Page Hero -->
+
+
+  <!-- Start Pricing Preview -->
+  <section class="pricing-preview" id="pricing">
+    <div class="container">
+      <div class="pricing-preview-heading"><div class="eyebrow">Transparent tuition</div><h2>Choose a pace that fits your family</h2><p>Plans start from $6/hour and include a free trial lesson. Select a starting point below; we’ll confirm the best match after learning about your goals.</p><span class="preview-starting">100% Satisfaction Guarantee · No Credit Card Required</span></div>
+      <div class="row g-3">
+        <div class="col-md-4"><article class="preview-plan"><h3>Lite</h3><div class="preview-price">From $24 / month</div><p>2 classes per week · 30 minutes each · approx. 4 hours/month</p><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i>1-on-1 instruction</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Flexible scheduling</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Monthly progress report</li></ul></article></div>
+        <div class="col-md-4"><article class="preview-plan featured"><h3>Standard · Popular</h3><div class="preview-price">From $54 / month</div><p>3 classes per week · 45 minutes each · approx. 9 hours/month</p><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i>Personalized tutor match</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Flexible scheduling</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Monthly milestones</li></ul></article></div>
+        <div class="col-md-4"><article class="preview-plan"><h3>Intensive</h3><div class="preview-price">From $96 / month</div><p>4 classes per week · 60 minutes each · approx. 16 hours/month or customized frequency</p><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i>Advanced learning support</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Priority scheduling</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Free trial included</li></ul></article></div>
+      </div>
+      <p class="preview-guarantee">Complete the form below to discuss your best plan with our team.</p>
+    </div>
+  </section>
+  <!-- End Pricing Preview -->
 
   <!-- Start Registration Section -->
   <main class="registration-section">
@@ -151,7 +207,14 @@
             <div id="formAlert" class="alert d-none" role="alert"></div>
 
             <!-- Start Registration Form -->
-            <form id="trialForm" novalidate>
+            <form id="trialForm" action="https://formsubmit.co/ajax/azzahrawain.academy@gmail.com" method="POST" data-admin-email="azzahrawain.academy@gmail.com" novalidate>
+              <input type="hidden" name="_subject" value="New Free Trial Request — Az-Zahrawain Academy">
+              <input type="hidden" name="_template" value="table">
+              <input type="hidden" name="_captcha" value="false">
+              <input type="hidden" name="_replyto" id="replyTo" value="">
+              <input type="hidden" name="leadSource" id="leadSource" value="direct">
+              <textarea name="_autoresponse" hidden>Assalamu Alaikum wa Rahmatullahi wa Barakatuh. We are delighted to connect with you, and we remind you that 'The best among you are those who learn the Quran and teach it.' We will reply to you soon.</textarea>
+
               <h3 class="form-section-title"><span>1</span><div>Contact / Guardian Details<small class="form-helper">Required for minors / Optional for adults registering for themselves</small></div></h3>
               <div class="row g-3">
                 <div class="col-md-6"><label class="form-label" for="parentName">Applicant / parent full name <span id="parentNameRequired" class="text-danger d-none">*</span> <span class="optional-note">(optional for adults)</span></label><input class="form-control" id="parentName" name="parentName" type="text" autocomplete="name"></div>
@@ -165,7 +228,8 @@
                 <div class="col-md-6"><label class="form-label" for="studentName">Student’s name <span class="text-danger">*</span></label><input class="form-control" id="studentName" name="studentName" type="text" required></div>
                 <div class="col-md-6"><label class="form-label" for="ageGroup">Age group <span class="text-danger">*</span></label><select class="form-select" id="ageGroup" name="ageGroup" required><option value="" selected disabled>Select age group</option><option value="4-7">4–7 years</option><option value="8-12">8–12 years</option><option value="13-18">13–18 years</option><option value="adult">Adult learner</option></select></div>
                 <div class="col-md-6"><label class="form-label" for="level">Current Quran level</label><select class="form-select" id="level" name="level"><option value="beginner">Complete beginner</option><option value="letters">Learning letters</option><option value="recitation">Can read / recite</option><option value="memorization">Already memorizing</option><option value="advanced">Advanced Tajweed</option></select></div>
-                <div class="col-md-6"><label class="form-label" for="tutor">Tutor preference</label><select class="form-select" id="tutor" name="tutor"><option>No preference</option><option>Male tutor</option><option>Female tutor</option></select></div>
+                <div class="col-md-6"><label class="form-label" for="tutor">Preferred tutor gender</label><select class="form-select" id="tutor" name="tutor"><option>No preference</option><option>Male tutor</option><option>Female tutor</option></select></div>
+                <div class="col-12"><label class="form-label" for="courseInterest">Course interest <span class="text-danger">*</span></label><select class="form-select" id="courseInterest" name="courseInterest" required><option value="" selected disabled>Choose a learning path</option><option>Quran Recitation &amp; Tajweed</option><option>Quran Memorization (Hifz)</option><option>Arabic &amp; Islamic Studies</option><option>Customized learning plan</option></select></div>
               </div>
 
               <h3 class="form-section-title"><span>3</span> Schedule preferences</h3>
@@ -181,6 +245,7 @@
               <div class="form-check mb-3"><input class="form-check-input" id="consent" name="consent" type="checkbox" required><label class="form-check-label consent" for="consent">I agree to be contacted by Az-Zahrawain Academy about this free trial lesson. <span class="text-danger">*</span></label></div>
               <button class="btn btn-gold submit-button" type="submit"><i class="fa-solid fa-calendar-check me-2" aria-hidden="true"></i>Request My Free Trial</button>
               <p class="privacy-note"><i class="fa-solid fa-lock me-1" aria-hidden="true"></i>Your details are private and will only be used to arrange your lesson.</p>
+              <div class="policy-links" aria-label="Legal policies"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a><a href="child-protection.html">COPPA &amp; Child Protection</a></div>
             </form>
             <!-- End Registration Form -->
           </div>
@@ -190,27 +255,52 @@
   </main>
   <!-- End Registration Section -->
 
+
+  <!-- Start Submission Confirmation Modal -->
+  <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered"><div class="modal-content border-0 shadow-lg"><div class="modal-header border-0"><h2 class="modal-title h4" id="successModalLabel"><i class="fa-solid fa-circle-check text-success me-2" aria-hidden="true"></i>Request received</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body pt-0"><p class="confirmation-message mb-0">Assalamu Alaikum wa Rahmatullahi wa Barakatuh. We are delighted to connect with you, and we remind you that 'The best among you are those who learn the Quran and teach it.' We will reply to you soon.</p></div><div class="modal-footer border-0 d-flex flex-wrap justify-content-center gap-2"><a id="successWhatsApp" class="btn btn-success" href="https://wa.me/201110467123" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp me-1" aria-hidden="true"></i>Message us on WhatsApp</a><button type="button" class="btn btn-gold" data-bs-dismiss="modal">Continue</button></div></div></div>
+  </div>
+  <!-- End Submission Confirmation Modal -->
+
+  <!-- Start Submission Error Modal -->
+  <div class="modal fade" id="errorModal" tabindex="-1" aria-labelledby="errorModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered"><div class="modal-content border-0 shadow-lg"><div class="modal-header border-0"><h2 class="modal-title h4" id="errorModalLabel"><i class="fa-solid fa-circle-exclamation text-danger me-2" aria-hidden="true"></i>We couldn’t send your request</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body pt-0"><p id="errorModalMessage" class="mb-0">Please check your details and try again. You can also contact us directly on WhatsApp.</p></div><div class="modal-footer border-0"><a class="btn btn-success" href="https://wa.me/201110467123" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp me-1" aria-hidden="true"></i>Contact WhatsApp</a><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button></div></div></div>
+  </div>
+  <!-- End Submission Error Modal -->
+
   <!-- Start Footer -->
   <footer id="contact">
     <div class="container">
       <div class="row g-4">
         <div class="col-lg-5"><h3><span class="brand-mark" aria-hidden="true"><svg class="brand-logo" viewBox="0 0 64 64" role="img" aria-label="Az-Zahrawain Academy logo"><defs><linearGradient id="logoGoldFooter" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4e5a5"/><stop offset="1" stop-color="#d4af37"/></linearGradient></defs><path d="M32 16v31" fill="none" stroke="url(#logoGoldFooter)" stroke-linecap="round" stroke-width="2.5"/><path d="M31 24c-6-7-14-8-21-6v25c7-2 15-1 22 5V24Z" fill="none" stroke="url(#logoGoldFooter)" stroke-linejoin="round" stroke-width="3"/><path d="M33 24c6-7 14-8 21-6v25c-7-2-15-1-22 5V24Z" fill="none" stroke="url(#logoGoldFooter)" stroke-linejoin="round" stroke-width="3"/><path d="m32 5 1.8 5.2L39 12l-5.2 1.8L32 19l-1.8-5.2L25 12l5.2-1.8L32 5Z" fill="#f4e5a5"/><path d="m43 9 .9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9.9-2.6Z" fill="#d4af37"/><path d="M27 29h10l-10 7h10" fill="none" stroke="#0F172A" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg></span>Az-Zahrawain Academy</h3><p class="mt-3 mb-0">Helping children and families grow closer to the Quran, wherever they live.</p></div>
-        <div class="col-6 col-lg-3"><h4>Explore</h4><ul><li><a href="index.html#programs">Programs</a></li><li><a href="index.html#why-az-zahrawain">Why Az-Zahrawain</a></li><li><a href="blog.html">Media Library</a></li><li><a href="index.html">Home</a></li></ul></div>
-        <div class="col-6 col-lg-4"><h4>Connect</h4><p class="mb-2"><a href="mailto:https://helmi2027.github.io/az-zahrawain-academy/">https://helmi2027.github.io/az-zahrawain-academy/</a></p><a class="social-link" href="#contact" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a class="social-link" href="#contact" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a class="social-link" href="#contact" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></div>
+        <div class="col-6 col-lg-3"><h4>Explore</h4><ul><li><a href="index.html#programs">Programs</a></li><li><a href="index.html#why-az-zahrawain">Why Az-Zahrawain</a></li><li><a href="blog.html">Media Library</a></li><li><a href="index.html">Home</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="terms-of-service.html">Terms of Service</a></li><li><a href="child-protection.html">COPPA &amp; Child Protection</a></li></ul></div>
+        <div class="col-6 col-lg-4"><h4>Connect</h4><p class="mb-2"><a href="mailto:azzahrawain.academy@gmail.com">azzahrawain.academy@gmail.com</a></p><p class="mb-2"><a href="https://wa.me/201110467123" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp me-1" aria-hidden="true"></i>WhatsApp us</a></p><a class="social-link" href="#contact" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a class="social-link" href="#contact" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a class="social-link" href="#contact" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></div>
       </div>
       <div class="copyright">© 2026 Az-Zahrawain Academy. All rights reserved.</div>
     </div>
   </footer>
   <!-- End Footer -->
 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script>
-    // Start Free Trial Form Validation
+    // Start Free Trial Form Validation & FormSubmit Workflow
     (function () {
       const form = document.getElementById('trialForm');
       const alertBox = document.getElementById('formAlert');
       const ageGroup = document.getElementById('ageGroup');
       const parentName = document.getElementById('parentName');
       const parentNameRequired = document.getElementById('parentNameRequired');
+      const email = document.getElementById('email');
+      const replyTo = document.getElementById('replyTo');
+      const leadSource = document.getElementById('leadSource');
+      const successModalElement = document.getElementById('successModal');
+      const errorModalElement = document.getElementById('errorModal');
+      const successModal = bootstrap.Modal.getOrCreateInstance(successModalElement);
+      const errorModal = bootstrap.Modal.getOrCreateInstance(errorModalElement);
+      const successWhatsApp = document.getElementById('successWhatsApp');
+      const studentName = document.getElementById('studentName');
+      const submitButton = form.querySelector('button[type="submit"]');
+      const defaultButtonHTML = submitButton.innerHTML;
 
       function updateGuardianRequirement() {
         const isMinor = ageGroup.value && ageGroup.value !== 'adult';
@@ -219,90 +309,99 @@
         parentName.setAttribute('aria-required', String(isMinor));
       }
 
-      ageGroup.addEventListener('change', updateGuardianRequirement);
-      updateGuardianRequirement();
-
       function showAlert(message, type) {
         alertBox.className = 'alert alert-' + type;
         alertBox.textContent = message;
         alertBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
       }
 
-      form.addEventListener('submit', function (event) {
+      function showError(message) {
+        document.getElementById('errorModalMessage').textContent = message;
+        errorModal.show();
+      }
+
+      function setBusy(isBusy) {
+        submitButton.disabled = isBusy;
+        submitButton.innerHTML = isBusy
+          ? '<i class="fa-solid fa-spinner fa-spin me-2" aria-hidden="true"></i>Sending request...'
+          : defaultButtonHTML;
+      }
+
+      function updateSuccessWhatsApp(name) {
+        const submittedName = (name || 'there').trim() || 'there';
+        const welcomeMessage = `Assalamu Alaikum,
+Welcome to Az-Zahrawain Academy!
+
+Dear ${submittedName}, we are glad to connect with you within 24 hours.
+
+We would like to remind you of the Prophet's saying (PBUH):
+"The best among you are those who learn the Quran and teach it."
+
+Thank you for registering!`;
+        successWhatsApp.href = 'https://wa.me/201110467123?text=' + encodeURIComponent(welcomeMessage);
+      }
+
+      ageGroup.addEventListener('change', updateGuardianRequirement);
+      email.addEventListener('input', function () { replyTo.value = email.value.trim(); });
+      updateGuardianRequirement();
+      const source = new URLSearchParams(window.location.search).get('source');
+      if (source) leadSource.value = source;
+
+      form.addEventListener('submit', async function (event) {
         event.preventDefault();
         event.stopPropagation();
 
         const daysSelected = document.querySelectorAll('input[name="days"]:checked').length > 0;
         const timesSelected = document.querySelectorAll('input[name="times"]:checked').length > 0;
         const phone = document.getElementById('phone');
-        const phoneLooksValid = phone.value.trim().replace(/[\s().-]/g, '').match(/^\+?[0-9]{7,15}$/);
+        const phoneLooksValid = /^\+?[0-9]{7,15}$/.test(phone.value.trim().replace(/[\s().-]/g, ''));
         updateGuardianRequirement();
-
+        replyTo.value = email.value.trim();
         form.classList.add('was-validated');
+
         if (!form.checkValidity() || !daysSelected || !timesSelected || !phoneLooksValid) {
-          if (!phoneLooksValid) phone.setCustomValidity('Please enter a valid phone number with country code.');
-          else phone.setCustomValidity('');
-          const guardianMessage = parentName.required && !parentName.value.trim() ? 'Please add the parent/guardian name for a minor student.' : 'Please review the highlighted fields and choose at least one day and time.';
-          showAlert(guardianMessage, 'danger');
+          phone.setCustomValidity(phoneLooksValid ? '' : 'Please enter a valid phone number with country code.');
+          const message = parentName.required && !parentName.value.trim()
+            ? 'Please add the parent/guardian name for a minor student.'
+            : 'Please review the highlighted fields and choose at least one day and time.';
+          showAlert(message, 'danger');
+          showError(message);
           return;
         }
+
         phone.setCustomValidity('');
-        const valueOf = function (name) {
-          const field = form.elements.namedItem(name);
-          return field ? field.value.trim() : '';
-        };
-        const selectedValues = function (name) {
-          return Array.from(form.querySelectorAll('input[name="' + name + '"]:checked'))
-            .map(function (input) {
-              return input.parentElement.textContent.trim().replace(/\s+/g, ' ');
-            });
-        };
-        const data = {
-          parentName: valueOf('parentName'),
-          email: valueOf('email'),
-          phone: valueOf('phone'),
-          country: valueOf('country'),
-          studentName: valueOf('studentName'),
-          ageGroup: valueOf('ageGroup'),
-          level: valueOf('level'),
-          tutor: valueOf('tutor'),
-          timezone: valueOf('timezone'),
-          frequency: valueOf('frequency'),
-          days: selectedValues('days'),
-          times: selectedValues('times'),
-          message: valueOf('message')
-        };
-        const whatsappMessage = [
-          'طلب تجربة مجانية | Free Trial Request',
-          '',
-          'بيانات التواصل | Contact details',
-          'اسم المتقدم / ولي الأمر | Applicant / parent: ' + (data.parentName || 'Not provided'),
-          'البريد الإلكتروني | Email: ' + data.email,
-          'الهاتف | Phone: ' + data.phone,
-          'الدولة | Country: ' + data.country,
-          '',
-          'بيانات الطالب | Student details',
-          'اسم الطالب | Student: ' + data.studentName,
-          'الفئة العمرية | Age group: ' + data.ageGroup,
-          'مستوى القرآن | Quran level: ' + data.level,
-          'تفضيل المعلم | Tutor preference: ' + data.tutor,
-          '',
-          'المواعيد المفضلة | Schedule preferences',
-          'المنطقة الزمنية | Time zone: ' + data.timezone,
-          'عدد الدروس | Frequency: ' + data.frequency,
-          'الأيام | Days: ' + data.days.join(', '),
-          'الأوقات | Times: ' + data.times.join(', '),
-          '',
-          'رسالة إضافية | Additional message: ' + (data.message || 'None')
-        ].join('\n');
-        const whatsappUrl = 'https://wa.me/201110467123?text=' + encodeURIComponent(whatsappMessage);
-        showAlert('Redirecting to WhatsApp to complete your request...', 'success');
-        window.open(whatsappUrl, '_blank');
+        setBusy(true);
+        showAlert('Sending your request securely…', 'info');
+        const submittedName = studentName.value.trim() || parentName.value.trim();
+
+        try {
+          const response = await fetch(form.action, {
+            method: 'POST',
+            body: new FormData(form),
+            headers: { 'Accept': 'application/json' }
+          });
+          if (!response.ok) throw new Error('The form service returned an error.');
+
+          form.reset();
+          form.classList.remove('was-validated');
+          updateGuardianRequirement();
+          replyTo.value = '';
+          leadSource.value = source || 'direct';
+          updateSuccessWhatsApp(submittedName);
+          alertBox.className = 'alert d-none';
+          successModal.show();
+        } catch (error) {
+          console.error('Trial form submission failed:', error);
+          showAlert('We could not send your request. Please try again or contact us on WhatsApp.', 'danger');
+          showError('We could not send your request right now. Please try again or contact us directly on WhatsApp.');
+        } finally {
+          setBusy(false);
+        }
       });
 
-      document.getElementById('phone').addEventListener('input', function () { this.setCustomValidity(''); });
+      phone.addEventListener('input', function () { this.setCustomValidity(''); });
     }());
-    // End Free Trial Form Validation
+    // End Free Trial Form Validation & FormSubmit Workflow
   </script>
 </body>
 </html>
