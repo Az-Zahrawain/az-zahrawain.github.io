@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Terms of Service for Az-Zahrawain Academy online Quran and Arabic lessons.">
+  <title>Terms of Service | Az-Zahrawain Academy</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Open+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --sage: #1e4620;
+      --sage-dark: #123117;
+      --sage-soft: #eaf2e8;
+      --cream: #fbfaf5;
+      --cream-deep: #f2eee2;
+      --gold: #d4af37;
+      --gold-light: #f4e5a5;
+      --ink: #18301b;
+      --muted: #607065;
+      --white: #ffffff;
+      --shadow: 0 18px 50px rgba(18, 49, 23, .12);
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--cream);
+      font-family: "Open Sans", sans-serif;
+      line-height: 1.65;
+    }
+    h1, h2, h3, h4, .navbar-brand, .btn { font-family: "Montserrat", sans-serif; }
+    h2 { font-weight: 800; letter-spacing: -.02em; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1160px; }
+
+    /* Start Navbar */
+    .navbar {
+      background: rgba(30, 70, 32, .98);
+      box-shadow: 0 3px 18px rgba(0,0,0,.08);
+    }
+    .navbar-brand { color: var(--white); font-size: 1.22rem; font-weight: 800; letter-spacing: .01em; }
+    .brand-mark {
+      display: inline-grid; place-items: center; width: 39px; height: 39px; margin-right: .55rem;
+      border: 1px solid rgba(244,229,165,.55); border-radius: 50%; color: var(--gold-light);
+    }
+    .navbar .nav-link { color: rgba(255,255,255,.82); font-weight: 600; margin: 0 .35rem; }
+    .navbar .nav-link:hover, .navbar .nav-link:focus { color: var(--gold-light); }
+    .btn-gold { background: var(--gold); border: 2px solid var(--gold); color: var(--sage-dark); font-weight: 800; }
+    .btn-gold:hover, .btn-gold:focus { background: var(--gold-light); border-color: var(--gold-light); color: var(--sage-dark); }
+    .navbar-toggler { border-color: rgba(255,255,255,.4); }
+    .navbar-toggler-icon { filter: invert(1); }
+    /* End Navbar */
+
+    /* Start Hero Section */
+    .hero {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      min-height: 680px;
+      display: flex;
+      align-items: center;
+      color: var(--white);
+      background: linear-gradient(120deg, var(--sage-dark) 0%, var(--sage) 58%, #285b2c 100%);
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      inset: -30%;
+      opacity: .085;
+      background-image:
+        linear-gradient(30deg, transparent 44%, rgba(255,255,255,.9) 45%, transparent 46%),
+        linear-gradient(150deg, transparent 44%, rgba(255,255,255,.9) 45%, transparent 46%),
+        linear-gradient(90deg, transparent 48%, rgba(255,255,255,.8) 49%, transparent 50%);
+      background-size: 76px 132px;
+      transform: rotate(12deg);
+      pointer-events: none;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      width: 470px; height: 470px; right: -180px; top: -180px;
+      border: 1px solid rgba(244,229,165,.20); border-radius: 50%;
+      box-shadow: 0 0 0 28px rgba(244,229,165,.04), 0 0 0 58px rgba(244,229,165,.03);
+    }
+    .hero-content { padding: 6rem 0; }
+    .eyebrow { color: var(--gold-light); font-size: .78rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .hero h1 { max-width: 700px; margin: 1rem 0 1.25rem; font-size: clamp(2.35rem, 5vw, 4.45rem); font-weight: 800; line-height: 1.08; }
+    .hero-lead { max-width: 600px; color: rgba(255,255,255,.84); font-size: 1.12rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: .85rem; margin-top: 2rem; }
+    .btn-outline-light { border-width: 2px; font-weight: 700; }
+    .btn-outline-light:hover { color: var(--sage); }
+    .hero-image-wrap { position: relative; max-width: 530px; margin-left: auto; }
+    .hero-image-wrap::before { content: ""; position: absolute; inset: 16px -14px -14px 16px; border: 2px solid rgba(244,229,165,.72); border-radius: 22px; transform: rotate(3deg); }
+    .hero-image { position: relative; display: block; width: 100%; aspect-ratio: 4/3; object-fit: cover; border: 9px solid rgba(255,255,255,.94); border-radius: 20px; box-shadow: 0 24px 55px rgba(0,0,0,.28); }
+    .hero-card { position: absolute; left: -24px; bottom: 24px; display: flex; align-items: center; gap: .75rem; max-width: 220px; padding: .85rem 1rem; color: var(--ink); background: var(--white); border-radius: 13px; box-shadow: var(--shadow); font-size: .82rem; font-weight: 700; }
+    .hero-card i { display: grid; place-items: center; flex: 0 0 35px; width: 35px; height: 35px; color: var(--sage); background: var(--gold-light); border-radius: 50%; }
+    /* End Hero Section */
+
+    .hero-video-caption { margin: .9rem 0 0; color: var(--gold-light); font-family: "Open Sans", sans-serif; font-size: 1rem; font-weight: 600; line-height: 1.45; letter-spacing: .01em; }
+
+
+    .hero-video-wrap { position: relative; max-width: 560px; margin-left: auto; }
+    
+    .hero-video { position: relative; overflow: hidden; background: var(--sage-dark); border: 8px solid rgba(255,255,255,.94); border-radius: 20px; box-shadow: 0 24px 55px rgba(0,0,0,.28); }
+    .hero-video-eyebrow { margin-bottom: .65rem; text-align: center; }
+
+    .hero-video iframe { width: 100%; height: 100%; border: 0; }
+
+
+    /* Start Trust Section */
+    .trust { position: relative; margin-top: -34px; z-index: 3; }
+    .trust-panel { padding: 1.25rem; background: var(--white); border-radius: 15px; box-shadow: var(--shadow); }
+    .trust-item { display: flex; align-items: center; gap: .8rem; padding: .5rem 1rem; }
+    .trust-item + .trust-item { border-left: 1px solid #e6ebe5; }
+    .trust-item i { color: var(--gold); font-size: 1.4rem; }
+    .trust-item strong { display: block; color: var(--sage); font-size: .95rem; }
+    .trust-item span { color: var(--muted); font-size: .78rem; }
+    /* End Trust Section */
+
+    /* Start About Us Section */
+    .about-section { background: var(--cream); }
+    .about-panel { position: relative; overflow: hidden; padding: clamp(1.6rem, 4vw, 3rem); color: var(--white); background: linear-gradient(135deg, var(--sage-dark), var(--sage)); border-radius: 18px; box-shadow: var(--shadow); }
+    .about-panel::after { content: ""; position: absolute; width: 230px; height: 230px; right: -90px; top: -90px; border: 1px solid rgba(244,229,165,.35); border-radius: 50%; box-shadow: 0 0 0 22px rgba(244,229,165,.06), 0 0 0 46px rgba(244,229,165,.04); pointer-events: none; }
+    .about-kicker { color: var(--gold-light); font-size: .78rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    .about-panel h2 { margin: .55rem 0 .85rem; color: var(--white); }
+    .about-panel .about-lead { max-width: 700px; margin-bottom: 1.5rem; color: rgba(255,255,255,.84); }
+    .about-point { height: 100%; padding: 1.1rem; background: rgba(255,255,255,.09); border: 1px solid rgba(244,229,165,.2); border-radius: 12px; }
+    .about-point i { margin-bottom: .65rem; color: var(--gold-light); font-size: 1.25rem; }
+    .about-point h3 { margin-bottom: .35rem; color: var(--white); font-size: 1rem; font-weight: 800; }
+    .about-point p { margin: 0; color: rgba(255,255,255,.76); font-size: .82rem; line-height: 1.55; }
+    /* End About Us Section */
+
+
+    /* Start Programs Section */
+    .section-pad { padding: 6rem 0; }
+    .section-kicker { color: var(--sage); font-size: .78rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    .section-heading { max-width: 680px; margin: .65rem auto 1rem; }
+    .section-intro { max-width: 650px; margin: 0 auto 2.7rem; color: var(--muted); }
+    .program-card { height: 100%; padding: 2rem; background: var(--white); border: 1px solid #e6ece2; border-radius: 16px; box-shadow: 0 8px 25px rgba(18,49,23,.05); transition: transform .2s ease, box-shadow .2s ease; }
+    .program-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+    .program-icon { display: grid; place-items: center; width: 55px; height: 55px; margin-bottom: 1.3rem; color: var(--sage); background: var(--gold-light); border-radius: 14px; font-size: 1.35rem; }
+    .program-card h3 { font-size: 1.15rem; font-weight: 800; }
+    .program-card p { color: var(--muted); font-size: .92rem; }
+    .program-card a { color: var(--sage); font-weight: 800; font-size: .9rem; }
+    /* End Programs Section */
+
+    /* Start Tutors & Video Section */
+    .video-section { background: var(--cream-deep); }
+    .tutors-heading { max-width: 720px; margin-bottom: 1.5rem; }
+    .tutors-heading h2 { margin: .55rem 0 .65rem; }
+    .tutors-heading p { max-width: 680px; margin: 0; color: var(--muted); }
+    .tutor-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.85rem; }
+    .tutor-card { height: 100%; padding: 1rem; background: var(--white); border: 1px solid rgba(212,175,55,.22); border-radius: 15px; box-shadow: 0 8px 25px rgba(15,23,42,.07); transition: transform .2s ease, box-shadow .2s ease; }
+    .tutor-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .tutor-top { display: flex; align-items: center; gap: .75rem; margin-bottom: .5rem; }
+    .tutor-avatar { display: grid; place-items: center; flex: 0 0 50px; width: 50px; height: 50px; color: var(--gold-light); background: linear-gradient(135deg, var(--sage-dark), #334155); border: 2px solid var(--gold); border-radius: 50%; font-family: "Montserrat", sans-serif; font-size: .9rem; font-weight: 700; box-shadow: 0 0 0 3px rgba(212,175,55,.15); }
+    .tutor-card h3 { margin: 0 0 .15rem; font-size: .92rem; line-height: 1.3; font-weight: 700; }
+    .tutor-title { display: block; color: var(--muted); font-size: .68rem; line-height: 1.3; }
+    .tutor-card p { margin: .4rem 0 .6rem; color: var(--muted); font-size: .75rem; line-height: 1.45; }
+    .language-badge { display: inline-flex; align-items: center; gap: .3rem; padding: .25rem .5rem; color: var(--sage); background: var(--sage-soft); border-radius: 999px; font-size: .65rem; font-weight: 700; }
+    .language-badge i { color: var(--gold); }
+    .video-player { overflow: hidden; background: var(--sage-dark); border: 5px solid var(--white); border-radius: 18px; box-shadow: var(--shadow); }
+    .video-player .ratio { min-height: 250px; }
+    .video-player iframe { border: 0; }
+    .video-caption { margin: .8rem 0 0; color: var(--muted); font-size: .78rem; text-align: center; }
+    /* End Tutors & Video Section */
+
+    /* Start FAQ Section */
+    .faq-section { background: var(--cream); }
+    .faq-heading { max-width: 720px; margin: 0 auto 2rem; text-align: center; }
+    .faq-heading h2 { margin: .55rem 0 .65rem; }
+    .faq-heading p { max-width: 650px; margin: 0 auto; color: var(--muted); }
+    .faq-accordion { max-width: 860px; margin: 0 auto; }
+    .faq-accordion .accordion-item { margin-bottom: .8rem; background: var(--white); border: 1px solid rgba(30,70,32,.14); border-radius: 12px; overflow: hidden; box-shadow: 0 6px 18px rgba(18,49,23,.05); }
+    .faq-accordion .accordion-button { padding: 1.1rem 1.25rem; color: var(--sage-dark); background: var(--white); font-family: "Montserrat", sans-serif; font-size: .98rem; font-weight: 700; box-shadow: none; }
+    .faq-accordion .accordion-button:not(.collapsed) { color: var(--white); background: var(--sage); }
+    .faq-accordion .accordion-button::after { filter: none; }
+    .faq-accordion .accordion-button:not(.collapsed)::after { filter: brightness(0) invert(1); }
+    .faq-accordion .accordion-body { padding: 1rem 1.25rem 1.2rem; color: var(--muted); background: var(--cream); font-size: .92rem; }
+    /* End FAQ Section */
+
+
+    /* Start CTA Section */
+    .cta-section { padding: 4.5rem 0; color: var(--white); background: var(--sage); }
+    .cta-section h2 { max-width: 690px; margin: 0 auto .8rem; }
+    .cta-section p { max-width: 620px; margin: 0 auto 1.5rem; color: rgba(255,255,255,.78); }
+    /* End CTA Section */
+
+    /* Start Footer */
+    footer { padding: 3rem 0 1.4rem; color: rgba(255,255,255,.74); background: var(--sage-dark); }
+    footer h3, footer h4 { color: var(--white); }
+    footer h3 { font-size: 1.2rem; }
+    footer h4 { font-size: .85rem; text-transform: uppercase; letter-spacing: .1em; }
+    footer ul { list-style: none; padding: 0; margin: 0; }
+    footer li { margin: .45rem 0; font-size: .9rem; }
+    footer a:hover { color: var(--gold-light); }
+    .social-link { display: inline-grid; place-items: center; width: 34px; height: 34px; margin-right: .3rem; color: var(--white); border: 1px solid rgba(255,255,255,.28); border-radius: 50%; }
+    .copyright { padding-top: 1.5rem; margin-top: 2rem; border-top: 1px solid rgba(255,255,255,.15); font-size: .8rem; }
+    /* End Footer */
+
+    @media (max-width: 991.98px) {
+      .hero { min-height: auto; }
+      .hero-content { padding: 5rem 0 6rem; }
+      .hero-image-wrap { max-width: 620px; margin: 2rem auto 0; }
+      .trust { margin-top: -22px; }
+      .trust-item { padding: .7rem; }
+    }
+    @media (max-width: 767.98px) {
+      .hero-content { padding: 4rem 0 5rem; }
+      .hero h1 { font-size: clamp(2.15rem, 10vw, 3.2rem); }
+      .hero-lead { font-size: 1rem; }
+      .hero-actions .btn { width: 100%; }
+      .hero-image-wrap { margin: 2.5rem .7rem 0; }
+      .hero-card { left: -8px; bottom: 14px; }
+      .trust { margin-top: -12px; }
+      .trust-item + .trust-item { border-left: 0; border-top: 1px solid #e6ebe5; }
+      .section-pad { padding: 4.5rem 0; }
+      .tutor-grid { grid-template-columns: 1fr; }
+      .video-player { margin-top: .5rem; }
+    }
+  
+    /* Unified Academy Logo */
+    .brand-mark { width: 40px; height: 40px; border-radius: 50%; overflow: hidden; display: inline-grid; place-items: center; margin-right: .55rem; }
+    .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  
+    /* Mobile overflow protection: preserves desktop layout and accessibility zoom */
+    *, *::before, *::after { box-sizing: border-box; }
+    @media (max-width: 768px) {
+      html, body { overflow-x: clip; }
+      img, section, .container, .card { max-width: 100%; }
+      .container, .row, .navbar, .navbar-collapse { min-width: 0; }
+      .btn { max-width: 100%; }
+    }
+  
+    /* Footer mobile email and column overflow protection */
+    footer .row > [class*="col-"] { min-width: 0; }
+    footer a[href^="mailto:"] { overflow-wrap: anywhere; word-break: break-word; }
+  
+    .policy-hero { padding: 5rem 0 4.5rem; color: var(--white); background: linear-gradient(120deg, var(--sage-dark), var(--sage)); }
+    .policy-hero h1 { margin: .65rem 0 0; font-size: clamp(2rem, 5vw, 3.5rem); }
+    .policy-section { padding: 4.5rem 0 5.5rem; background: var(--cream); }
+    .policy-card { max-width: 900px; margin: 0 auto; padding: clamp(1.4rem, 4vw, 3rem); background: var(--white); border: 1px solid #e6ece2; border-radius: 18px; box-shadow: var(--shadow); }
+    .policy-card h2 { margin: 2rem 0 .55rem; color: var(--sage); font-size: 1.25rem; }
+    .policy-card h2:first-child { margin-top: 0; }
+    .policy-card p, .policy-card li { color: var(--muted); font-size: .95rem; }
+    .policy-card ul { padding-left: 1.25rem; }
+    .policy-card a { color: var(--sage); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+
+    /* Shared legal/footer mobile safeguards */
+    footer .row > [class*="col-"] { min-width: 0; }
+    footer a[href^="mailto:"] { overflow-wrap: anywhere; word-break: break-word; }
+
+    /* Unified navbar spacing and responsive dropdown behavior */
+    .navbar .navbar-nav { flex-wrap: nowrap; }
+    .navbar .nav-link,
+    .navbar .dropdown-toggle,
+    .navbar .btn { white-space: nowrap; }
+    .navbar .dropdown-menu { min-width: 15rem; padding: .55rem; margin-top: .55rem; background: var(--white); border: 1px solid rgba(212,175,55,.25); border-radius: 12px; box-shadow: 0 14px 32px rgba(18,49,23,.15); }
+    .navbar .dropdown-item { padding: .58rem .75rem; color: var(--ink); border-radius: 8px; font-size: .84rem; font-weight: 600; white-space: nowrap; }
+    .navbar .dropdown-item:hover, .navbar .dropdown-item:focus { color: var(--sage); background: var(--sage-soft); }
+    @media (min-width: 992px) {
+      .navbar .dropdown:hover > .dropdown-menu,
+      .navbar .dropdown:focus-within > .dropdown-menu { display: block; animation: navDropIn .18s ease-out; }
+    }
+    @keyframes navDropIn { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: translateY(0); } }
+    @media (max-width: 991.98px) {
+      .navbar .navbar-nav { align-items: stretch !important; }
+      .navbar .dropdown-menu { margin: .2rem 0 .45rem; border: 0; box-shadow: none; background: rgba(255,255,255,.08); }
+      .navbar .dropdown-item { color: rgba(255,255,255,.84); white-space: normal; }
+      .navbar .dropdown-item:hover, .navbar .dropdown-item:focus { color: var(--gold-light); background: rgba(255,255,255,.08); }
+    }
+    #connect { scroll-margin-top: 90px; }
+
+    /* Arabic footer hadith and academy image */
+    .footer-hadith { margin: 1rem 0 0; color: var(--gold-light); font-family: "Amiri", "Cairo", serif; font-size: clamp(1.15rem, 2vw, 1.45rem); font-weight: 700; line-height: 1.9; text-align: left; }
+    footer .col-lg-5 > img { width: 180px; max-width: 100%; margin-top: 2rem; margin-left: auto; margin-right: auto; border: 1px solid rgba(244,229,165,.25); }
+    .footer-connect .footer-hadith { margin-top: 1.25rem; font-size: clamp(1.55rem, 3vw, 2.1rem); text-align: center; }
+    .footer-image-space { height: 180px; margin-top: 2rem; }
+  </style>
+</head>
+<body>
+  <!-- Start Unified Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><span class="brand-mark"><img src="assets/azhar.webp" alt="Az-Zahrawain Academy"></span>Az-Zahrawain Academy</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html#programs">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#why-az-zahrawain">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#tutors">Tutors</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#testimonials">Testimonials</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="resourcesMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">Resources</a>
+            <ul class="dropdown-menu" aria-labelledby="resourcesMenu">
+              <li><a class="dropdown-item" href="blog.html">Media Library</a></li>
+              <li><a class="dropdown-item" href="index.html#faq">FAQ</a></li>
+              <li><a class="dropdown-item" href="privacy.html">Privacy Policy</a></li>
+              <li><a class="dropdown-item" href="terms.html">Terms of Service</a></li>
+              <li><a class="dropdown-item" href="coppa.html">COPPA &amp; Child Protection</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="index.html#connect">Contact</a></li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0"><a class="btn btn-gold px-3 py-2" href="register.html">Book Your Free Trial</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- End Unified Navbar -->
+  
+  <header class="policy-hero"><div class="container"><div class="eyebrow">Az-Zahrawain Academy</div><h1>Terms of Service</h1></div></header>
+  <main class="policy-section"><div class="container"><article class="policy-card"><p><strong>Last Updated: December 2026</strong></p><h2>1. Overview &amp; Acceptance of Terms</h2><p>These Terms of Service describe the family-friendly expectations for using Az-Zahrawain Academy’s website and booking one-to-one online Qur’an and Arabic lessons. By requesting a trial or enrolling, you agree to these terms.</p><h2>2. Free Trial &amp; Enrollment</h2><p>Families may request a free trial session through the registration form. We coordinate a suitable tutor and time across available US and EU time zones. Monthly tuition plans include the Standard plan from $40/month and Intensive plan from $60/month, or another plan agreed with the family before enrollment.</p><h2>3. Scheduling, Rescheduling &amp; Attendance</h2><p>Please provide at least 12–24 hours’ notice when possible if a session must be rescheduled. Tutors commit to punctual attendance and will communicate promptly about unexpected changes. Makeup arrangements depend on notice, tutor availability, and the agreed plan.</p><h2>4. Student &amp; Parent Conduct</h2><p>Students and families are expected to maintain a respectful learning environment, provide a stable internet connection, and support appropriate supervision for young learners. Everyone should treat tutors and other participants with courtesy.</p><h2>5. Intellectual Property &amp; Materials</h2><p>Academy teaching materials, recordings, and website content are provided for personal student use only. They may not be copied, redistributed, sold, or publicly shared without written permission.</p><h2>6. Contact Information</h2><p>For questions or support, contact <a href="mailto:azzahrawain.academy@gmail.com">azzahrawain.academy@gmail.com</a> or use our <a href="https://wa.me/201067835486" target="_blank" rel="noopener noreferrer">WhatsApp support</a>.</p></article></div></main>
+  <!-- Start Footer -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-lg-5"><h3><span class="brand-mark"><img src="assets/azhar.webp" alt="Az-Zahrawain Academy"></span>Az-Zahrawain Academy</h3><div class="footer-image-space" aria-hidden="true"></div></div>
+        <div class="col-12 col-md-3 col-lg-3"><h4>Explore</h4><ul><li><a href="index.html#programs">Programs</a></li><li><a href="index.html#why-az-zahrawain">Why Az-Zahrawain</a></li><li><a href="index.html#testimonials">Testimonials</a></li><li><a href="blog.html">Media Library</a></li><li><a href="register.html">Free Trial</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="coppa.html">COPPA &amp; Child Protection</a></li></ul></div>
+        <div id="connect" class="col-12 col-md-5 col-lg-4 footer-connect"><h4>Connect</h4><p class="mb-2"><a href="mailto:azzahrawain.academy@gmail.com">azzahrawain.academy@gmail.com</a></p><p class="mb-2"><a href="https://wa.me/201067835486" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp me-1" aria-hidden="true"></i>WhatsApp us</a></p><a class="social-link" href="https://www.youtube.com/@zahrawain-academy" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a><p class="footer-hadith" dir="rtl" lang="ar">خيركم من تعلم القرآن وعلمه</p></div>
+      </div>
+      <div class="copyright">© 2026 Az-Zahrawain Academy. All rights reserved.</div>
+    </div>
+  </footer>
+  <!-- End Footer -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    (function () {
+      const mainNav = document.getElementById('mainNav');
+      if (!mainNav || typeof bootstrap === 'undefined') return;
+      mainNav.querySelectorAll('a:not(.dropdown-toggle)').forEach(function (link) {
+        link.addEventListener('click', function () {
+          if (window.matchMedia('(max-width: 991.98px)').matches) {
+            bootstrap.Collapse.getOrCreateInstance(mainNav, { toggle: false }).hide();
+          }
+        });
+      });
+    }());
+  </script>
+</body>
+</html>
