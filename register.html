@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Book a free Quran lesson with Az-Zahrawain Academy. No credit card required.">
   <title>Book Your Free Trial | Az-Zahrawain Academy</title>
 
@@ -141,6 +141,15 @@
     /* Unified Academy Logo */
     .brand-mark { width: 40px; height: 40px; border-radius: 50%; overflow: hidden; display: inline-grid; place-items: center; margin-right: .55rem; }
     .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  
+    /* Mobile overflow protection: preserves desktop layout and accessibility zoom */
+    *, *::before, *::after { box-sizing: border-box; }
+    @media (max-width: 768px) {
+      html, body { overflow-x: clip; }
+      img, section, .container, .card { max-width: 100%; }
+      .container, .row, .navbar, .navbar-collapse { min-width: 0; }
+      .btn { max-width: 100%; }
+    }
   </style>
 </head>
 <body>
