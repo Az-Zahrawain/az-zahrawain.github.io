@@ -175,6 +175,7 @@
       .navbar .dropdown-item:hover, .navbar .dropdown-item:focus { color: var(--gold-light); background: rgba(255,255,255,.08); }
     }
     #connect { scroll-margin-top: 90px; }
+    #transparent-tuition { scroll-margin-top: 90px; }
 
     /* Arabic footer hadith and academy image */
     .footer-hadith { margin: 1rem 0 0; color: var(--gold-light); font-family: "Amiri", "Cairo", serif; font-size: clamp(1.15rem, 2vw, 1.45rem); font-weight: 700; line-height: 1.9; text-align: left; }
@@ -197,18 +198,16 @@
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
       <div class="collapse navbar-collapse" id="mainNav">
         <ul class="navbar-nav ms-auto align-items-lg-center">
-          <li class="nav-item"><a class="nav-link" href="index.html#programs">Programs</a></li>
           <li class="nav-item"><a class="nav-link" href="index.html#why-az-zahrawain">About Us</a></li>
           <li class="nav-item"><a class="nav-link" href="index.html#tutors">Tutors</a></li>
-          <li class="nav-item"><a class="nav-link" href="index.html#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Media Library</a></li>
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" id="resourcesMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">Resources</a>
             <ul class="dropdown-menu" aria-labelledby="resourcesMenu">
-              <li><a class="dropdown-item" href="blog.html">Media Library</a></li>
+              <li><a class="dropdown-item" href="index.html#programs">Programs</a></li>
+              <li><a class="dropdown-item" href="index.html#testimonials">Testimonials</a></li>
               <li><a class="dropdown-item" href="index.html#faq">FAQ</a></li>
-              <li><a class="dropdown-item" href="privacy.html">Privacy Policy</a></li>
-              <li><a class="dropdown-item" href="terms.html">Terms of Service</a></li>
-              <li><a class="dropdown-item" href="coppa.html">COPPA &amp; Child Protection</a></li>
+              <li><a class="dropdown-item" href="register.html#transparent-tuition">Tuition</a></li>
             </ul>
           </li>
           <li class="nav-item"><a class="nav-link" href="#connect">Contact</a></li>
@@ -231,7 +230,7 @@
 
 
   <!-- Start Pricing Preview -->
-  <section class="pricing-preview" id="pricing">
+  <section class="pricing-preview notranslate" id="transparent-tuition" translate="no">
     <div class="container">
       <div class="pricing-preview-heading"><div class="eyebrow">Transparent tuition</div><h2>Choose a pace that fits your family</h2><p>Plans start from $6/hour and include a free trial lesson. Select a starting point below; we’ll confirm the best match after learning about your goals.</p><span class="preview-starting">100% Satisfaction Guarantee · No Credit Card Required</span></div>
       <div class="row g-3">
@@ -245,7 +244,7 @@
   <!-- End Pricing Preview -->
 
   <!-- Start Registration Section -->
-  <main class="registration-section">
+  <main class="registration-section notranslate" translate="no">
     <div class="container">
       <div class="row g-4 g-xl-5 align-items-start">
         <div class="col-lg-4 order-lg-2">
@@ -264,7 +263,7 @@
             <div id="formAlert" class="alert d-none" role="alert"></div>
 
             <!-- Start Registration Form -->
-            <form id="trialForm" action="https://formsubmit.co/ajax/azzahrawain.academy@gmail.com" method="POST" data-admin-email="azzahrawain.academy@gmail.com" novalidate>
+            <form id="trialForm" action="https://formsubmit.co/ajax/azzahrawain.academy@gmail.com" method="POST" data-admin-email="azzahrawain.academy@gmail.com" novalidate class="notranslate" translate="no">
               <input type="hidden" name="_subject" value="New Free Trial Request — Az-Zahrawain Academy">
               <input type="hidden" name="_template" value="table">
               <input type="hidden" name="_captcha" value="false">
