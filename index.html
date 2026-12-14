@@ -314,13 +314,16 @@
 
     /* Footer brand description */
     .footer-description { max-width: 340px; margin: 1rem 0 0; color: rgba(255,255,255,.78); font-family: "Open Sans", sans-serif; font-size: .88rem; line-height: 1.75; overflow-wrap: anywhere; }
+
+    /* Protect academy name from automatic translation */
+    .notranslate { unicode-bidi: isolate; }
   </style>
 </head>
 <body>
   <!-- Start Unified Navbar -->
   <nav class="navbar navbar-expand-lg sticky-top" aria-label="Main navigation">
     <div class="container">
-      <a class="navbar-brand" href="index.html"><span class="brand-mark"><img src="assets/logo.jpg" alt="Az-Zahrawain Academy Logo"></span>Az-Zahrawain Academy</a>
+      <a class="navbar-brand" href="index.html"><span class="brand-mark"><img src="assets/logo.jpg" alt="Az-Zahrawain Academy Logo"></span><span class="notranslate" translate="no">Az-Zahrawain Academy</span></a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
       <div class="collapse navbar-collapse" id="mainNav">
         <ul class="navbar-nav ms-auto align-items-lg-center">
@@ -390,7 +393,7 @@
   <section class="section-pad about-section" id="about" aria-labelledby="about-title">
     <div class="container">
       <div class="about-panel">
-        <div class="about-kicker">About Az-Zahrawain Academy</div>
+        <div class="about-kicker">About <span class="notranslate" translate="no">Az-Zahrawain Academy</span></div>
         <h2 id="about-title">A gentle, confident path to learning the Quran</h2>
         <p class="about-lead">Our mission is to help Muslims around the world build a lasting relationship with the Quran and Arabic through authentic, encouraging online education. Every lesson is designed to meet the learner with patience, clarity, and care.</p>
         <div class="row g-3">
@@ -471,7 +474,7 @@
       <div class="faq-heading">
         <div class="section-kicker">Questions, answered clearly</div>
         <h2 id="faq-title">Frequently Asked Questions</h2>
-        <p>Everything you need to know before beginning your Quran learning journey with Az-Zahrawain Academy.</p>
+        <p>Everything you need to know before beginning your Quran learning journey with <span class="notranslate" translate="no">Az-Zahrawain Academy</span>.</p>
       </div>
       <div class="accordion faq-accordion" id="faqAccordion">
         <div class="accordion-item">
@@ -540,11 +543,11 @@
   <footer>
     <div class="container">
       <div class="row g-4">
-        <div class="col-12 col-lg-5"><h3><span class="brand-mark"><img src="assets/logo.jpg" alt="Az-Zahrawain Academy Logo"></span>Az-Zahrawain Academy</h3><p class="footer-description">1-on-1 online Qur’an, Tajweed, and Arabic classes for children and adults worldwide — tailored to your pace, goals, and time zone.</p></div>
+        <div class="col-12 col-lg-5"><h3><span class="brand-mark"><img src="assets/logo.jpg" alt="Az-Zahrawain Academy Logo"></span><span class="notranslate" translate="no">Az-Zahrawain Academy</span></h3><p class="footer-description">1-on-1 online Qur’an, Tajweed, and Arabic classes for children and adults worldwide — tailored to your pace, goals, and time zone.</p></div>
         <div class="col-12 col-md-3 col-lg-3"><h4>Explore</h4><ul><li><a href="index.html#programs">Programs</a></li><li><a href="index.html#why-az-zahrawain">Why Az-Zahrawain</a></li><li><a href="index.html#testimonials">Testimonials</a></li><li><a href="blog.html">Media Library</a></li><li><a href="register.html">Free Trial</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="coppa.html">COPPA &amp; Child Protection</a></li></ul></div>
         <div id="connect" class="col-12 col-md-5 col-lg-4 footer-connect"><h4>Connect</h4><p class="mb-2"><a href="mailto:azzahrawain.academy@gmail.com">azzahrawain.academy@gmail.com</a></p><p class="mb-2"><a href="https://wa.me/201067835486" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp me-1" aria-hidden="true"></i>WhatsApp us</a></p><a class="social-link" href="https://www.youtube.com/@zahrawain-academy" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a><a class="social-link" href="https://www.facebook.com/zahrawain.academy" target="_blank" rel="noopener noreferrer" aria-label="Az-Zahrawain Academy on Facebook" title="Az-Zahrawain Academy on Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a><p class="footer-hadith" dir="rtl" lang="ar">خيركم من تعلم القرآن وعلمه</p></div>
       </div>
-      <div class="copyright">© 2026 Az-Zahrawain Academy. All rights reserved.</div>
+      <div class="copyright">© 2026 <span class="notranslate" translate="no">Az-Zahrawain Academy</span>. All rights reserved.</div>
     </div>
   </footer>
   <!-- End Footer -->
