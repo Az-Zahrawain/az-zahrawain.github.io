@@ -39,7 +39,11 @@
     .blog-hero .container { position: relative; }
     .eyebrow { color: var(--gold-light); font-size: .78rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
     .blog-hero h1 { max-width: 780px; margin: .9rem auto 1rem; font-size: clamp(2.3rem, 5vw, 4rem); line-height: 1.1; }
-    .blog-hero p { max-width: 700px; margin: auto; color: rgba(255,255,255,.82); font-size: 1.08rem; }
+    .blog-hero-subtext { display: flex; max-width: 820px; margin: 1.35rem auto 0; align-items: center; flex-direction: column; gap: .65rem; text-align: center; }
+    .blog-hero-subtext p { margin: 0; }
+    .blog-hero-verse { color: var(--gold-light); font-family: "Amiri", "Cairo", serif; font-size: clamp(1.25rem, 2.6vw, 1.7rem); font-weight: 700; line-height: 1.9; }
+    .blog-hero-translation { color: rgba(255,255,255,.72); font-size: clamp(.82rem, 1.7vw, .98rem); font-style: italic; line-height: 1.65; }
+    .blog-hero-message { color: rgba(255,255,255,.9); font-size: clamp(.92rem, 1.8vw, 1.08rem); line-height: 1.7; }
     /* End Blog Hero */
 
     /* Start Resources Hub */
@@ -213,7 +217,7 @@
     /* Arabic footer hadith and academy image */
     .footer-hadith { margin: 1rem 0 0; color: var(--gold-light); font-family: "Amiri", "Cairo", serif; font-size: clamp(1.15rem, 2vw, 1.45rem); font-weight: 700; line-height: 1.9; text-align: left; }
     footer .col-lg-5 > img { width: 180px; max-width: 100%; margin-top: 2rem; margin-left: auto; margin-right: auto; border: 1px solid rgba(244,229,165,.25); }
-    .footer-connect .footer-hadith { margin-top: 1.25rem; font-size: clamp(1.55rem, 3vw, 2.1rem); text-align: center; }
+    .footer-connect .footer-hadith { margin-top: 2rem; font-size: clamp(1.55rem, 3vw, 2.1rem); text-align: center; }
     .footer-image-space { height: 180px; margin-top: 2rem; }
 
     /* Footer brand description */
@@ -256,7 +260,11 @@
     <div class="container">
       <div class="eyebrow"><i class="fa-solid fa-sparkles me-2" aria-hidden="true"></i>Knowledge &amp; Inspiration</div>
       <h1>Islamic Resources &amp; Media Hub</h1>
-      <p>Grow your understanding, renew your heart, and make Quran learning a meaningful part of everyday life for children, youth, and adults.</p>
+      <div class="blog-hero-subtext">
+        <p class="blog-hero-verse" dir="rtl" lang="ar">كِتَابٌ أَنزَلْنَاهُ إِلَيْكَ مُبَارَكٌ لِّيَدَّبَّرُوا آيَاتِهِ</p>
+        <p class="blog-hero-translation">[This is] a blessed Book which We have revealed to you, [O Muhammad], that they might reflect upon its verses.</p>
+        <p class="blog-hero-message">Reflect with purpose, renew the heart, and weave Quranic guidance into daily life across every generation.</p>
+      </div>
     </div>
   </header>
   <!-- End Blog Hero -->
@@ -362,7 +370,7 @@
       <div class="row g-4">
         <div class="col-12 col-lg-5"><h3><span class="brand-mark"><img src="assets/logo.jpg" alt="Az-Zahrawain Academy Logo"></span><span class="notranslate" translate="no">Az-Zahrawain Academy</span></h3><p class="footer-description">1-on-1 online Qur’an, Tajweed, and Arabic classes for children and adults worldwide — tailored to your pace, goals, and time zone.</p></div>
         <div class="col-12 col-md-3 col-lg-3"><h4>Explore</h4><ul><li><a href="index.html#programs">Programs</a></li><li><a href="index.html#why-az-zahrawain">Why Az-Zahrawain</a></li><li><a href="index.html#testimonials">Testimonials</a></li><li><a href="blog.html">Media Library</a></li><li><a href="register.html">Free Trial</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="coppa.html">COPPA &amp; Child Protection</a></li></ul></div>
-        <div id="connect" class="col-12 col-md-5 col-lg-4 footer-connect"><h4>Connect</h4><p class="mb-2"><a href="mailto:azzahrawain.academy@gmail.com">azzahrawain.academy@gmail.com</a></p><p class="mb-2"><a href="https://wa.me/201067835486" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp me-1" aria-hidden="true"></i>WhatsApp us</a></p><a class="social-link" href="https://www.youtube.com/@zahrawain-academy" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a><a class="social-link" href="https://www.facebook.com/zahrawain.academy" target="_blank" rel="noopener noreferrer" aria-label="Az-Zahrawain Academy on Facebook" title="Az-Zahrawain Academy on Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a><p class="footer-hadith" dir="rtl" lang="ar">خيركم من تعلم القرآن وعلمه</p></div>
+        <div id="connect" class="col-12 col-md-5 col-lg-4 footer-connect"><h4>Connect</h4><p class="mb-2"><a href="mailto:azzahrawain.academy@gmail.com">azzahrawain.academy@gmail.com</a></p><p class="mb-2"><a href="https://wa.me/201067835486" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp me-1" aria-hidden="true"></i>WhatsApp us</a></p><a class="social-link" href="https://www.youtube.com/@zahrawain-academy" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a><a class="social-link" href="https://www.facebook.com/zahrawain.academy" target="_blank" rel="noopener noreferrer" aria-label="Az-Zahrawain Academy on Facebook" title="Az-Zahrawain Academy on Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a><p class="footer-hadith" dir="rtl" lang="ar">خيركم من تعلم القرآن و علمه</p></div>
       </div>
       <div class="copyright">© 2026 <span class="notranslate" translate="no">Az-Zahrawain Academy</span>. All rights reserved.</div>
     </div>
