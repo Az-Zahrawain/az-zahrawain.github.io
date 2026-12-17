@@ -197,7 +197,7 @@
     /* End CTA Section */
 
     /* Start Testimonials Section */
-    .testimonials-section { padding: 5.5rem 0; background: var(--cream-deep); scroll-margin-top: 90px; }
+    .testimonials-section { padding: 5.5rem 0; background: var(--cream-deep); }
     .testimonials-heading { max-width: 720px; margin: 0 auto 2rem; text-align: center; }
     .testimonials-heading h2 { margin: .6rem 0 .7rem; color: var(--sage-dark); }
     .testimonials-heading p { max-width: 680px; margin: 0 auto; color: var(--muted); }
@@ -232,7 +232,7 @@
     .testimonial-nav { display: grid; place-items: center; flex: 0 0 42px; width: 42px; height: 42px; color: var(--sage-dark); background: var(--white); border: 1px solid rgba(212,175,55,.45); border-radius: 50%; box-shadow: 0 5px 15px rgba(18,49,23,.08); transition: color .2s ease, background .2s ease, transform .2s ease; }
     .testimonial-nav:hover, .testimonial-nav:focus-visible { color: var(--sage-dark); background: var(--gold-light); transform: translateY(-2px); }
     .testimonial-counter { margin: 1.25rem 0 0; color: var(--sage-dark); font-family: "Montserrat", sans-serif; font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-align: center; }
-    @media (max-width: 767.98px) { .testimonials-section { padding: 4.5rem 0; scroll-margin-top: 78px; } .testimonial-deck-wrap { gap: .45rem; } .testimonial-deck { min-height: 410px; } .testimonial-nav { flex-basis: 36px; width: 36px; height: 36px; } }
+    @media (max-width: 767.98px) { .testimonials-section { padding: 4.5rem 0; } .testimonial-deck-wrap { gap: .45rem; } .testimonial-deck { min-height: 410px; } .testimonial-nav { flex-basis: 36px; width: 36px; height: 36px; } }
     /* End Testimonials Section */
 
     /* Start Footer */
@@ -309,7 +309,7 @@
     /* Arabic footer hadith and academy image */
     .footer-hadith { margin: 1rem 0 0; color: var(--gold-light); font-family: "Amiri", "Cairo", serif; font-size: clamp(1.15rem, 2vw, 1.45rem); font-weight: 700; line-height: 1.9; text-align: left; }
     footer .col-lg-5 > img { width: 180px; max-width: 100%; margin-top: 2rem; margin-left: auto; margin-right: auto; border: 1px solid rgba(244,229,165,.25); }
-    .footer-connect .footer-hadith { margin-top: 2rem; font-size: clamp(1.55rem, 3vw, 2.1rem); text-align: center; }
+    .footer-connect .footer-hadith { margin-top: 1.25rem; font-size: clamp(1.55rem, 3vw, 2.1rem); text-align: center; }
     .footer-image-space { height: 180px; margin-top: 2rem; }
 
     /* Footer brand description */
@@ -317,39 +317,6 @@
 
     /* Protect academy name from automatic translation */
     .notranslate { unicode-bidi: isolate; }
-
-    /* Match the sunset-red visual identity used by blog.html */
-    :root {
-      --sage: #9d3f4f;
-      --sage-dark: #4b1f2b;
-      --sage-soft: #fbe5e7;
-      --cream: #fffafa;
-      --cream-deep: #fff4f5;
-      --ink: #4a3037;
-      --muted: #7b5e66;
-      --shadow: 0 18px 50px rgba(111,37,55,.12);
-    }
-    .navbar { background: #4b1f2b !important; box-shadow: 0 4px 20px rgba(75,31,43,.28); }
-    .navbar .nav-link:hover, .navbar .nav-link:focus { color: #ffd9df; }
-    .hero { background: linear-gradient(125deg, #6f2537 0%, #9d3f4f 52%, #d4778b 100%); }
-    .hero-card { color: #4a3037; }
-    .about-section, .faq-section { background: #fffafa; }
-    .about-panel { background: linear-gradient(135deg, #6f2537, #a74657); }
-    .section-kicker, .program-card a { color: #9d3f4f; }
-    .program-card { border-color: rgba(157,63,79,.2); box-shadow: 0 8px 25px rgba(111,37,55,.06); }
-    .program-icon { color: #7b3042; }
-    .video-section, .testimonials-section { background: #fbe5e7; }
-    .tutor-card { border-color: rgba(157,63,79,.2); box-shadow: 0 8px 25px rgba(111,37,55,.07); }
-    .video-player { background: #4c1d2a; }
-    .language-badge, .testimonial-location { color: #7b3042; background: #fbe5e7; }
-    .faq-accordion .accordion-item { border-color: rgba(157,63,79,.2); box-shadow: 0 6px 18px rgba(111,37,55,.06); }
-    .faq-accordion .accordion-button:not(.collapsed), .cta-section { background: #9d3f4f; }
-    .faq-accordion .accordion-body { background: #fbe5e7; }
-    .testimonials-heading h2 { color: #6f2537; }
-    .testimonial-card { border-color: rgba(157,63,79,.28); box-shadow: 0 8px 25px rgba(111,37,55,.07); }
-    .testimonial-reviewer, .testimonial-counter { color: #6f2537; }
-    .testimonial-nav { color: #6f2537; border-color: rgba(157,63,79,.35); box-shadow: 0 5px 15px rgba(111,37,55,.08); }
-    footer { background: linear-gradient(135deg, #351622 0%, #6f2537 55%, #9d3f4f 100%); }
   </style>
 </head>
 <body>
