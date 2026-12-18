@@ -165,6 +165,7 @@
     .tutor-card { height: 100%; padding: 1rem; background: var(--white); border: 1px solid rgba(212,175,55,.22); border-radius: 15px; box-shadow: 0 8px 25px rgba(15,23,42,.07); transition: transform .2s ease, box-shadow .2s ease; }
     .tutor-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
     .helmi-card { grid-column: 1 / -1; }
+    .fareed-card { grid-column: 1 / -1; }
     .tutor-top { display: flex; align-items: center; gap: .75rem; margin-bottom: .5rem; }
     .tutor-avatar { display: grid; place-items: center; flex: 0 0 50px; width: 50px; height: 50px; color: var(--gold-light); background: linear-gradient(135deg, var(--sage-dark), #334155); border: 2px solid var(--gold); border-radius: 50%; font-family: "Montserrat", sans-serif; font-size: .9rem; font-weight: 700; box-shadow: 0 0 0 3px rgba(212,175,55,.15); }
     .tutor-avatar-photo { overflow: hidden; padding: 0; }
@@ -174,6 +175,8 @@
     .tutor-avatar-photo.image-failed .avatar-fallback { display: grid; place-items: center; width: 100%; height: 100%; }
     .helmi-avatar { border: none; outline: none; box-shadow: none; }
     .helmi-avatar img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; transform: none; background: transparent; }
+    .fareed-avatar { border: none; outline: none; box-shadow: none; }
+    .fareed-avatar img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; border-radius: 50%; }
     .tutor-card h3 { margin: 0 0 .15rem; font-size: .92rem; line-height: 1.3; font-weight: 700; }
     .tutor-title { display: block; color: var(--muted); font-size: .68rem; line-height: 1.3; }
     .tutor-card p { margin: .4rem 0 .6rem; color: var(--muted); font-size: .75rem; line-height: 1.45; }
@@ -186,6 +189,15 @@
     .video-player .ratio { min-height: 250px; }
     .video-player iframe { border: 0; }
     .video-caption { margin: .8rem 0 0; color: var(--muted); font-size: .78rem; text-align: center; }
+    .tutor-video-stack { display: grid; gap: 1rem; margin-top: 1.5rem; }
+    .tutor-video-card { overflow: hidden; background: var(--white); border: 1px solid rgba(212,175,55,.22); border-radius: 15px; box-shadow: 0 8px 25px rgba(15,23,42,.07); }
+    .tutor-video-card .ratio { background: var(--sage-dark); }
+    .tutor-video-card iframe { display: block; width: 100%; height: 100%; border: 0; }
+    .tutor-video-card-body { padding: .9rem 1rem 1rem; }
+    .tutor-video-card h3 { margin: 0 0 .3rem; color: var(--sage-dark); font-size: .98rem; line-height: 1.35; }
+    .tutor-video-card p { margin: 0 0 .65rem; color: var(--muted); font-size: .78rem; line-height: 1.5; }
+    .tutor-video-link { color: var(--sage); font-size: .78rem; font-weight: 800; }
+    .tutor-video-link:hover { color: var(--gold); }
     /* End Tutors & Video Section */
 
     /* Start FAQ Section */
@@ -462,10 +474,10 @@
               </div>
             </article>
             <article class="tutor-card mohamed-card">
-              <div class="tutor-top"><div class="tutor-avatar tutor-avatar-photo" aria-label="Mohamed Abd Elbasset El Adl - Online Qur’an &amp; Tajweed Tutor"><img src="assets/Mohammad.jpg" alt="Mohamed Abd Elbasset El Adl - Online Qur’an &amp; Tajweed Tutor" onerror="this.parentElement.classList.add('image-failed')"><span class="avatar-fallback" aria-hidden="true">MA</span></div><div><h3>Mohamed El Adl</h3><span class="tutor-title">Online Qur’an &amp; Tajweed Tutor</span></div></div>
+              <div class="tutor-top"><div class="tutor-avatar tutor-avatar-photo" aria-label="Mohamed El Adl - Online Qur’an &amp; Tajweed Tutor"><img src="assets/Mohammad.jpg" alt="Mohamed El Adl - Online Qur’an &amp; Tajweed Tutor" onerror="this.parentElement.classList.add('image-failed')"><span class="avatar-fallback" aria-hidden="true">MA</span></div><div><h3>Mohamed El Adl</h3><span class="tutor-title">Online Qur’an &amp; Tajweed Tutor</span></div></div>
               <p>B.Sc. in Electrical Engineering from Mansoura University (2016). Memorized the entire Holy Qur’an with strong command of Tajweed and specialized training in teaching Tajweed in English to non-Arabic speakers. Proficient in Zoom and online classroom tools to deliver clear, structured lessons.</p>
               <p class="tutor-quote">“Passionate about teaching the Qur’an and Tajweed to non-Arabic speakers, with a commitment to continuously developing engaging teaching methods.”</p>
-              <div class="tutor-tags" aria-label="Mohamed Abd Elbasset El Adl specialties">
+              <div class="tutor-tags" aria-label="Mohamed El Adl specialties">
                 <span class="tutor-tag">Qur’an &amp; Tajweed</span>
                 <span class="tutor-tag">Tajweed in English</span>
                 <span class="tutor-tag">Non-Arabic Speakers</span>
@@ -484,6 +496,19 @@
                 <span class="tutor-tag">US &amp; Canada (4+ Years)</span>
               </div>
             </article>
+            <article class="tutor-card fareed-card">
+              <div class="tutor-top"><div class="tutor-avatar tutor-avatar-photo fareed-avatar" aria-label="Mohamed Fareed - Qur’an, Tajweed &amp; Noor Al-Bayan Tutor"><img src="assets/Fareed.jpg" alt="Mohamed Fareed - Qur’an, Tajweed &amp; Noor Al-Bayan Tutor" onerror="this.parentElement.classList.add('image-failed')"><span class="avatar-fallback" aria-hidden="true">MF</span></div><div><h3>Mohamed Fareed</h3><span class="tutor-title">Qur’an, Tajweed &amp; Noor Al-Bayan Tutor</span></div></div>
+              <p>Hafiz of the Qur’an and Ijazah candidate in Hafs ‘an ‘Āsim, teaching Qur’an reading, Tajweed, and Noor Al-Bayan online to children and adults. B.Sc. in Economics from Alexandria University (3.99/4.0 GPA). Explains rules in clear English with screen-shared slides and tracks progress after every session.</p>
+              <p class="tutor-quote">“Hafiz of the Qur’an | Ijazah candidate, Hafs ‘an ‘Āsim.”</p>
+              <div class="tutor-tags" aria-label="Mohamed Fareed specialties">
+                <span class="tutor-tag">Noor Al-Bayan</span>
+                <span class="tutor-tag">Qur’an Reading</span>
+                <span class="tutor-tag">Tajweed</span>
+                <span class="tutor-tag">Kids &amp; Adults</span>
+                <span class="tutor-tag">English (B2)</span>
+                <span class="tutor-tag">Zoom &amp; Google Meet</span>
+              </div>
+            </article>
           </div>
         </div>
         <div class="col-lg-5">
@@ -493,6 +518,12 @@
             </div>
           </div>
           <p class="video-caption"><i class="fa-solid fa-circle-play me-1" aria-hidden="true"></i>Watch a sample live Quran recitation session</p>
+          <div class="tutor-video-stack" aria-label="Additional tutor activity videos">
+            <article class="tutor-video-card notranslate" translate="no">
+              <div class="ratio ratio-16x9"><iframe src="https://www.youtube-nocookie.com/embed/0JaE52qJ_Go" title="Noor Al-Bayan and Guided Recitation Session" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+              <div class="tutor-video-card-body"><h3>Noor Al-Bayan &amp; Guided Recitation Session</h3><p>See how visual guidance and steady recitation support learners at every stage.</p><a class="tutor-video-link" href="https://www.youtube.com/watch?v=0JaE52qJ_Go" target="_blank" rel="noopener noreferrer">Watch on YouTube <i class="fa-solid fa-arrow-up-right-from-square ms-1" aria-hidden="true"></i></a></div>
+            </article>
+          </div>
         </div>
       </div>
     </div>
