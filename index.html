@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google" content="notranslate">
   <meta name="description" content="Az-Zahrawain Academy offers live, one-to-one Quran and Arabic classes for children and families across the US and Europe.">
   <title>Az-Zahrawain Academy | Learn Quran with Confidence</title>
 
@@ -329,9 +330,15 @@
 
     /* Protect academy name from automatic translation */
     .notranslate { unicode-bidi: isolate; }
+
+    /* Translation policy: all page content is locked except the two blog resource areas. */
+    body.notranslate, body.notranslate * { }
+    body.notranslate [translate="no"],
+    body.notranslate .notranslate { unicode-bidi: isolate; }
+    .translation-allowed { unicode-bidi: isolate; }
   </style>
 </head>
-<body>
+<body class="notranslate" translate="no">
   <!-- Start Unified Navbar -->
   <nav class="navbar navbar-expand-lg sticky-top" aria-label="Main navigation">
     <div class="container">
@@ -582,6 +589,33 @@
   <!-- End Footer -->
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    /* Academy translation guard: only explicitly allowed blog areas may be translated. */
+    (function () {
+      var allowedSelectors = ['.articles-section', '.cards-reminders-section'];
+      var allowed = function (node) {
+        return node && node.closest && allowedSelectors.some(function (selector) { return node.closest(selector); });
+      };
+      window.AcademyI18n = window.AcademyI18n || {};
+      window.AcademyI18n.isTranslationAllowed = allowed;
+      window.AcademyI18n.setText = function (node, value) {
+        if (node && allowed(node)) node.textContent = value;
+      };
+      document.querySelectorAll('body.notranslate *').forEach(function (node) {
+        if (!allowed(node) && !node.matches('script, style')) {
+          node.setAttribute('translate', 'no');
+          node.classList.add('notranslate');
+          node.setAttribute('data-translation-locked', 'true');
+        }
+      });
+      document.querySelectorAll('.articles-section, .cards-reminders-section').forEach(function (node) {
+        node.setAttribute('translate', 'yes');
+        node.classList.remove('notranslate');
+        node.setAttribute('data-translation-allowed', 'true');
+      });
+    }());
+  </script>
 
   <script>
     (function () {

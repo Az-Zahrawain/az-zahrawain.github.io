@@ -225,9 +225,15 @@
 
     /* Protect academy name from automatic translation */
     .notranslate { unicode-bidi: isolate; }
+
+    /* Translation policy: all page content is locked except the two blog resource areas. */
+    body.notranslate, body.notranslate * { }
+    body.notranslate [translate="no"],
+    body.notranslate .notranslate { unicode-bidi: isolate; }
+    .translation-allowed { unicode-bidi: isolate; }
   </style>
 </head>
-<body>
+<body class="notranslate" translate="no">
   <!-- Start Unified Navbar -->
   <nav class="navbar navbar-expand-lg sticky-top" aria-label="Main navigation">
     <div class="container">
@@ -292,7 +298,7 @@
       </ul>
 
       <div class="tab-content" id="resourcesTabsContent">
-        <div class="tab-pane fade show active" id="articles-pane" role="tabpanel" aria-labelledby="articles-tab" tabindex="0">
+        <div class="tab-pane fade show active articles-section translation-allowed" id="articles-pane" translate="yes" role="tabpanel" aria-labelledby="articles-tab" tabindex="0">
           <div class="row g-4 balanced-grid">
             <div class="col-md-6 col-lg-4"><article class="resource-card"><img class="resource-image" src="https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Open Quran with prayer beads" loading="lazy"><div class="resource-card-body"><span class="resource-category">For Families</span><h2>Building a Daily Quran Habit at Home</h2><p>Simple, sustainable ideas to help your family make recitation part of a calm daily rhythm.</p><a class="resource-link" href="#article-modal-1" data-bs-toggle="modal" data-bs-target="#article-modal-1" aria-controls="article-modal-1">Read More <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div></article></div>
             <div class="col-md-6 col-lg-4"><article class="resource-card"><img class="resource-image" src="https://images.unsplash.com/photo-1585036156171-384164a8c675?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Quran pages beside a notebook" loading="lazy"><div class="resource-card-body"><span class="resource-category">Learning Guide</span><h2>How to Practice Tajweed with Confidence</h2><p>Understand the value of small, focused practice sessions for clearer pronunciation and recitation.</p><a class="resource-link" href="#article-modal-2" data-bs-toggle="modal" data-bs-target="#article-modal-2" aria-controls="article-modal-2">Read More <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div></article></div>
@@ -311,7 +317,7 @@
           </div>
         </div>
 
-        <div class="tab-pane fade" id="reminders-pane" role="tabpanel" aria-labelledby="reminders-tab" tabindex="0">
+        <div class="tab-pane fade cards-reminders-section translation-allowed" id="reminders-pane" translate="yes" role="tabpanel" aria-labelledby="reminders-tab" tabindex="0">
           <div class="row g-4 balanced-grid">
             <div class="col-md-6 col-lg-4"><article class="reminder-card"><i class="fa-solid fa-quote-left" aria-hidden="true"></i><blockquote>“The best of you are those who learn the Quran and teach it.”</blockquote><cite>Prophetic reminder · Sahih al-Bukhari</cite></article></div>
             <div class="col-md-6 col-lg-4"><article class="reminder-card"><i class="fa-solid fa-star-and-crescent" aria-hidden="true"></i><blockquote>“And We have certainly made the Quran easy for remembrance, so is there anyone who will remember?”</blockquote><cite>Quran 54:17</cite></article></div>
@@ -378,6 +384,33 @@
   <!-- End Footer -->
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    /* Academy translation guard: only explicitly allowed blog areas may be translated. */
+    (function () {
+      var allowedSelectors = ['.articles-section', '.cards-reminders-section'];
+      var allowed = function (node) {
+        return node && node.closest && allowedSelectors.some(function (selector) { return node.closest(selector); });
+      };
+      window.AcademyI18n = window.AcademyI18n || {};
+      window.AcademyI18n.isTranslationAllowed = allowed;
+      window.AcademyI18n.setText = function (node, value) {
+        if (node && allowed(node)) node.textContent = value;
+      };
+      document.querySelectorAll('body.notranslate *').forEach(function (node) {
+        if (!allowed(node) && !node.matches('script, style')) {
+          node.setAttribute('translate', 'no');
+          node.classList.add('notranslate');
+          node.setAttribute('data-translation-locked', 'true');
+        }
+      });
+      document.querySelectorAll('.articles-section, .cards-reminders-section').forEach(function (node) {
+        node.setAttribute('translate', 'yes');
+        node.classList.remove('notranslate');
+        node.setAttribute('data-translation-allowed', 'true');
+      });
+    }());
+  </script>
 
   <script>
     (function () {
