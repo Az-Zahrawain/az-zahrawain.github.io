@@ -166,6 +166,7 @@
     .tutor-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
     .helmi-card { grid-column: 1 / -1; }
     .fareed-card { grid-column: 1 / -1; }
+    .samah-card { grid-column: 1 / -1; }
     .tutor-top { display: flex; align-items: center; gap: .75rem; margin-bottom: .5rem; }
     .tutor-avatar { display: grid; place-items: center; flex: 0 0 50px; width: 50px; height: 50px; color: var(--gold-light); background: linear-gradient(135deg, var(--sage-dark), #334155); border: 2px solid var(--gold); border-radius: 50%; font-family: "Montserrat", sans-serif; font-size: .9rem; font-weight: 700; box-shadow: 0 0 0 3px rgba(212,175,55,.15); }
     .tutor-avatar-photo { overflow: hidden; padding: 0; }
@@ -177,6 +178,8 @@
     .helmi-avatar img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; transform: none; background: transparent; }
     .fareed-avatar { border: none; outline: none; box-shadow: none; }
     .fareed-avatar img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; border-radius: 50%; }
+    .samah-avatar { border: none; outline: none; box-shadow: none; }
+    .samah-avatar img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; border-radius: 50%; }
     .tutor-card h3 { margin: 0 0 .15rem; font-size: .92rem; line-height: 1.3; font-weight: 700; }
     .tutor-title { display: block; color: var(--muted); font-size: .68rem; line-height: 1.3; }
     .tutor-card p { margin: .4rem 0 .6rem; color: var(--muted); font-size: .75rem; line-height: 1.45; }
@@ -461,11 +464,11 @@
       <div class="row align-items-start g-5">
         <div class="col-lg-7">
           <div class="tutor-grid" aria-label="Tutor profiles">
-            <article class="tutor-card">
-              <div class="tutor-top"><div class="tutor-avatar" aria-label="Avatar placeholder for Maryam Magdy">MM</div><div><h3>Maryam Magdy</h3><span class="tutor-title">Online Qur’an, Tajweed &amp; Islamic Studies Tutor</span></div></div>
+            <article class="tutor-card notranslate" translate="no">
+              <div class="tutor-top"><div class="tutor-avatar" aria-label="Avatar placeholder for Miss Maryam Magdy">MM</div><div><h3>Miss Maryam Magdy</h3><span class="tutor-title">Online Qur’an, Tajweed &amp; Islamic Studies Tutor</span></div></div>
               <p>Bachelor of English Education (Very Good) from Al-Azhar University with B1-level English. Memorized the Qur’an at age 13 and holds an Ijazah in the narrations of Shu‘bah and Hafs ‘an ‘Asim. Experienced in online and offline Qur’an teaching, specializing in patient, interactive lessons for children and non-Arabic speakers.</p>
               <p class="tutor-quote">“I teach Islamic Studies and Tajweed using modern educational tools and interactive methods.”</p>
-              <div class="tutor-tags" aria-label="Maryam Magdy specialties">
+              <div class="tutor-tags" aria-label="Miss Maryam Magdy specialties">
                 <span class="tutor-tag">Qur’an &amp; Tajweed</span>
                 <span class="tutor-tag">Shu‘bah &amp; Hafs ‘an ‘Asim</span>
                 <span class="tutor-tag">Islamic Studies</span>
@@ -473,11 +476,11 @@
                 <span class="tutor-tag">Kids &amp; Non-Arabic Speakers</span>
               </div>
             </article>
-            <article class="tutor-card mohamed-card">
-              <div class="tutor-top"><div class="tutor-avatar tutor-avatar-photo" aria-label="Mohamed El Adl - Online Qur’an &amp; Tajweed Tutor"><img src="assets/Mohammad.jpg" alt="Mohamed El Adl - Online Qur’an &amp; Tajweed Tutor" onerror="this.parentElement.classList.add('image-failed')"><span class="avatar-fallback" aria-hidden="true">MA</span></div><div><h3>Mohamed El Adl</h3><span class="tutor-title">Online Qur’an &amp; Tajweed Tutor</span></div></div>
+            <article class="tutor-card notranslate" translate="no" mohamed-card">
+              <div class="tutor-top"><div class="tutor-avatar tutor-avatar-photo" aria-label="Ustadh Mohamed El Adl - Online Qur’an &amp; Tajweed Tutor"><img src="assets/Mohammad.jpg" alt="Ustadh Mohamed El Adl - Online Qur’an &amp; Tajweed Tutor" onerror="this.parentElement.classList.add('image-failed')"><span class="avatar-fallback" aria-hidden="true">MA</span></div><div><h3>Ustadh Mohamed El Adl</h3><span class="tutor-title">Online Qur’an &amp; Tajweed Tutor</span></div></div>
               <p>B.Sc. in Electrical Engineering from Mansoura University (2016). Memorized the entire Holy Qur’an with strong command of Tajweed and specialized training in teaching Tajweed in English to non-Arabic speakers. Proficient in Zoom and online classroom tools to deliver clear, structured lessons.</p>
               <p class="tutor-quote">“Passionate about teaching the Qur’an and Tajweed to non-Arabic speakers, with a commitment to continuously developing engaging teaching methods.”</p>
-              <div class="tutor-tags" aria-label="Mohamed El Adl specialties">
+              <div class="tutor-tags" aria-label="Ustadh Mohamed El Adl specialties">
                 <span class="tutor-tag">Qur’an &amp; Tajweed</span>
                 <span class="tutor-tag">Tajweed in English</span>
                 <span class="tutor-tag">Non-Arabic Speakers</span>
@@ -485,28 +488,41 @@
                 <span class="tutor-tag">English (Very Good)</span>
               </div>
             </article>
-            <article class="tutor-card helmi-card">
-              <div class="tutor-top"><div class="tutor-avatar tutor-avatar-photo helmi-avatar" aria-label="Helmi Hamdalla - Al-Azhar Educator &amp; Ph.D. Researcher in English Language Teaching"><img src="assets/Helmi.jpg" alt="Helmi Hamdalla - Al-Azhar Educator &amp; Ph.D. Researcher in English Language Teaching" onerror="this.parentElement.classList.add('image-failed')"><span class="avatar-fallback" aria-hidden="true">HH</span></div><div><h3>Helmi Hamdalla</h3><span class="tutor-title">Al-Azhar Educator &amp; Ph.D. Researcher in English Language Teaching</span></div></div>
+            <article class="tutor-card notranslate" translate="no" helmi-card">
+              <div class="tutor-top"><div class="tutor-avatar tutor-avatar-photo helmi-avatar" aria-label="Dr. Helmi Hamdalla - Al-Azhar Educator &amp; Ph.D. Researcher in English Language Teaching"><img src="assets/Helmi.jpg" alt="Dr. Helmi Hamdalla - Al-Azhar Educator &amp; Ph.D. Researcher in English Language Teaching" onerror="this.parentElement.classList.add('image-failed')"><span class="avatar-fallback" aria-hidden="true">HH</span></div><div><h3>Dr. Helmi Hamdalla</h3><span class="tutor-title">Al-Azhar Educator &amp; Ph.D. Researcher in English Language Teaching</span></div></div>
               <p>Al-Azhar educator and Ph.D. researcher in the Department of English Language Teaching at the Faculty of Education, with over four years of experience teaching Qur’an memorization and Tajweed to non-Arabic speakers in the United States and Canada.</p>
               <p class="tutor-quote">“The Qur’an is the life of the heart and soul, and serving the Qur’an is serving Allah. We seek our true reward with Allah, and our hearts fill with joy when we hear a non-Arabic-speaking student recite a verse of the Qur’an as the Prophet ﷺ recited it.”</p>
-              <div class="tutor-tags" aria-label="Helmi Hamdalla specialties">
+              <div class="tutor-tags" aria-label="Dr. Helmi Hamdalla specialties">
                 <span class="tutor-tag">Al-Azhar Educator</span>
                 <span class="tutor-tag">Ph.D. Researcher</span>
                 <span class="tutor-tag">Qur’an &amp; Tajweed</span>
                 <span class="tutor-tag">US &amp; Canada (4+ Years)</span>
               </div>
             </article>
-            <article class="tutor-card fareed-card">
-              <div class="tutor-top"><div class="tutor-avatar tutor-avatar-photo fareed-avatar" aria-label="Mohamed Fareed - Qur’an, Tajweed &amp; Noor Al-Bayan Tutor"><img src="assets/Fareed.jpg" alt="Mohamed Fareed - Qur’an, Tajweed &amp; Noor Al-Bayan Tutor" onerror="this.parentElement.classList.add('image-failed')"><span class="avatar-fallback" aria-hidden="true">MF</span></div><div><h3>Mohamed Fareed</h3><span class="tutor-title">Qur’an, Tajweed &amp; Noor Al-Bayan Tutor</span></div></div>
+            <article class="tutor-card notranslate" translate="no" fareed-card">
+              <div class="tutor-top"><div class="tutor-avatar tutor-avatar-photo fareed-avatar" aria-label="Ustadh Mohamed Fareed - Qur’an, Tajweed &amp; Noor Al-Bayan Tutor"><img src="assets/Fareed.jpg" alt="Ustadh Mohamed Fareed - Qur’an, Tajweed &amp; Noor Al-Bayan Tutor" onerror="this.parentElement.classList.add('image-failed')"><span class="avatar-fallback" aria-hidden="true">MF</span></div><div><h3>Ustadh Mohamed Fareed</h3><span class="tutor-title">Qur’an, Tajweed &amp; Noor Al-Bayan Tutor</span></div></div>
               <p>Hafiz of the Qur’an and Ijazah candidate in Hafs ‘an ‘Āsim, teaching Qur’an reading, Tajweed, and Noor Al-Bayan online to children and adults. B.Sc. in Economics from Alexandria University (3.99/4.0 GPA). Explains rules in clear English with screen-shared slides and tracks progress after every session.</p>
               <p class="tutor-quote">“Hafiz of the Qur’an | Ijazah candidate, Hafs ‘an ‘Āsim.”</p>
-              <div class="tutor-tags" aria-label="Mohamed Fareed specialties">
+              <div class="tutor-tags" aria-label="Ustadh Mohamed Fareed specialties">
                 <span class="tutor-tag">Noor Al-Bayan</span>
                 <span class="tutor-tag">Qur’an Reading</span>
                 <span class="tutor-tag">Tajweed</span>
                 <span class="tutor-tag">Kids &amp; Adults</span>
                 <span class="tutor-tag">English (B2)</span>
                 <span class="tutor-tag">Zoom &amp; Google Meet</span>
+              </div>
+            </article>
+            <article class="tutor-card notranslate" translate="no" samah-card notranslate" translate="no">
+              <div class="tutor-top"><div class="tutor-avatar tutor-avatar-photo samah-avatar" aria-label="Miss Samah Zakaria - Holy Qur’an, Basic Tajweed &amp; Early Childhood Tutor"><img src="assets/Samah.jpg" alt="Miss Samah Zakaria - Holy Qur’an, Basic Tajweed &amp; Early Childhood Tutor" onerror="this.parentElement.classList.add('image-failed')"><span class="avatar-fallback" aria-hidden="true">SZ</span></div><div><h3>Miss Samah Zakaria</h3><span class="tutor-title">Holy Qur’an, Basic Tajweed &amp; Early Childhood Tutor</span></div></div>
+              <p>Dedicated educator with 4 years of teaching experience, including two years teaching Holy Qur’an memorization and basic Tajweed and two years as a kindergarten teacher. Experienced in lesson planning, progress follow-up, and parent communication, holding a B.A. from Zagazig University and ICDL.</p>
+              <p class="tutor-quote">“Committed to helping young learners grow academically and spiritually with patience, structure, and care.”</p>
+              <div class="tutor-tags" aria-label="Miss Samah Zakaria specialties">
+                <span class="tutor-tag">Holy Qur’an</span>
+                <span class="tutor-tag">Basic Tajweed</span>
+                <span class="tutor-tag">Early Childhood</span>
+                <span class="tutor-tag">Lesson Planning</span>
+                <span class="tutor-tag">ICDL</span>
+                <span class="tutor-tag">Parent Communication</span>
               </div>
             </article>
           </div>
@@ -520,8 +536,8 @@
           <p class="video-caption"><i class="fa-solid fa-circle-play me-1" aria-hidden="true"></i>Watch a sample live Quran recitation session</p>
           <div class="tutor-video-stack" aria-label="Additional tutor activity videos">
             <article class="tutor-video-card notranslate" translate="no">
-              <div class="ratio ratio-16x9"><iframe src="https://www.youtube-nocookie.com/embed/0JaE52qJ_Go" title="Noor Al-Bayan and Guided Recitation Session" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-              <div class="tutor-video-card-body"><h3>Noor Al-Bayan &amp; Guided Recitation Session</h3><p>See how visual guidance and steady recitation support learners at every stage.</p><a class="tutor-video-link" href="https://www.youtube.com/watch?v=0JaE52qJ_Go" target="_blank" rel="noopener noreferrer">Watch on YouTube <i class="fa-solid fa-arrow-up-right-from-square ms-1" aria-hidden="true"></i></a></div>
+              <div class="ratio ratio-16x9"><iframe class="notranslate" translate="no" src="https://www.youtube.com/embed/hWII6l2EHG4?rel=0" title="Qur'an &amp; Tajweed Sample Lesson" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+              <div class="tutor-video-card-body"><h3>Qur'an &amp; Tajweed Sample Lesson</h3><p>Ustadh Mohamed Fareed Mostafa (17:01) — Structured online teaching sample.</p><a class="tutor-video-link" href="https://youtu.be/hWII6l2EHG4" target="_blank" rel="noopener noreferrer">Watch on YouTube <i class="fa-solid fa-arrow-up-right-from-square ms-1" aria-hidden="true"></i></a></div>
             </article>
           </div>
         </div>
