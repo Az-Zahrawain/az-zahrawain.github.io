@@ -153,6 +153,14 @@
     .program-card h3 { font-size: 1.15rem; font-weight: 800; }
     .program-card p { color: var(--muted); font-size: .92rem; }
     .program-card a { color: var(--sage); font-weight: 800; font-size: .9rem; }
+    .program-hadith { position: relative; max-width: 960px; margin: 0 auto 2.8rem; padding: clamp(1.75rem, 3.8vw, 2.75rem) clamp(1.35rem, 3vw, 2.35rem); background-image: linear-gradient(rgba(251,250,245,.82), rgba(251,250,245,.82)), url("assets/hadith-ornament.jpg"); background-position: center, center; background-repeat: no-repeat; background-size: cover, min(520px, 76%) auto; background-color: var(--cream-deep); border: 1px solid rgba(212,175,55,.34); border-radius: 18px; box-shadow: 0 10px 28px rgba(18,49,23,.08); text-align: center; overflow-wrap: anywhere; }
+    .program-hadith::before, .program-hadith::after { position: absolute; left: 50%; color: var(--gold); font-family: "Amiri", "Cairo", serif; font-size: 1rem; letter-spacing: .35em; transform: translateX(-50%); text-shadow: 0 0 7px rgba(212,175,55,.35); }
+    .program-hadith::before { content: "✦ ۞ ✦"; top: .25rem; }
+    .program-hadith::after { content: "✦ ۞ ✦"; bottom: .2rem; }
+    .program-hadith-intro { margin: 0 0 .65rem; color: var(--gold); font-family: "Amiri", "Cairo", serif; font-size: clamp(1.1rem, 2vw, 1.45rem); font-weight: 700; line-height: 1.7; }
+    .program-hadith-ar { position: relative; margin: 0; color: var(--sage-dark); font-family: "Amiri", "Cairo", serif; font-size: clamp(1.3rem, 2.6vw, 2rem); font-weight: 700; line-height: 2; }
+    .program-hadith-source { position: absolute; left: 0; bottom: .72em; color: var(--muted); font-family: "Amiri", "Cairo", serif; font-size: clamp(.68rem, 1.1vw, .84rem); font-weight: 400; line-height: 1.2; text-align: left; white-space: nowrap; }
+    .program-hadith-en { max-width: 860px; margin: 1rem auto 0; color: var(--gold); text-shadow: 0 0 8px rgba(212,175,55,.22); font-size: clamp(.82rem, 1.5vw, 1rem); line-height: 1.8; }
     /* End Programs Section */
 
     /* Start Tutors & Video Section */
@@ -363,7 +371,7 @@
         <ul class="navbar-nav ms-auto align-items-lg-center">
           <li class="nav-item"><a class="nav-link" href="#why-az-zahrawain">About Us</a></li>
           <li class="nav-item"><a class="nav-link" href="#tutors">Tutors</a></li>
-          <li class="nav-item"><a class="nav-link" href="blog.html">Media Library</a></li><li class="nav-item"><a class="nav-link" href="book.html">Books</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Media Library</a></li>
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" id="resourcesMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">Resources</a>
             <ul class="dropdown-menu" aria-labelledby="resourcesMenu">
@@ -444,10 +452,18 @@
       <div class="section-kicker">Learning paths for every stage</div>
       <h2 class="section-heading">A clear path from first letters to confident recitation</h2>
       <p class="section-intro">Our tutors meet students where they are and help them progress with encouragement, structure, and measurable milestones.</p>
+      <div class="program-hadith notranslate" translate="no" aria-label="Hadith about learning the Qur'an">
+        <p class="program-hadith-intro" lang="ar" dir="rtl">قال رسول الله ﷺ</p>
+        <p class="program-hadith-ar" lang="ar" dir="rtl">تعلّموا القرآن فإنه يأتي يوم القيامة شافعاً لأصحابه، وعليكم بالزهراوين: البقرة وآل عمران، فإنهما تأتيان يوم القيامة كأنهما غمامتان أو كأنهما غيايتان أو فرقان من طير، تحاجَّان عن أصحابهما، وعليكم بسورة البقرة، فإن أخذها بركة، وتركها حسرة، ولا يستطيعها البطلة .. <span class="program-hadith-source">(رواه مسلم)</span></p>
+        <p class="program-hadith-en" lang="en" dir="ltr">Learn the Qur'an, for it will come on the Day of Resurrection as an intercessor for its companions. Hold fast to the two bright ones — Al-Baqarah and Ali 'Imran — for they will come on the Day of Resurrection like two clouds, or two shades, or two flocks of birds in ranks, pleading for their companions. And hold fast to Surah Al-Baqarah, for taking it is a blessing, leaving it is a cause of regret, and the sorcerers cannot withstand it. (Narrated by Muslim)</p>
+      </div>
       <div class="row g-4 text-start">
-        <div class="col-md-4"><article class="program-card"><div class="program-icon"><i class="fa-solid fa-book-quran" aria-hidden="true"></i></div><h3>Quran Recitation & Tajweed</h3><p>Improve pronunciation, fluency, and beautiful recitation through a supportive one-to-one lesson plan.</p><a href="register.html">Start learning <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i></a></article></div>
-        <div class="col-md-4"><article class="program-card"><div class="program-icon"><i class="fa-solid fa-brain" aria-hidden="true"></i></div><h3>Quran Memorization (Hifz)</h3><p>Memorize with an age-appropriate routine, regular revision, and a tutor who keeps motivation high.</p><a href="register.html">Start learning <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i></a></article></div>
-        <div class="col-md-4"><article class="program-card"><div class="program-icon"><i class="fa-solid fa-language" aria-hidden="true"></i></div><h3>Arabic & Islamic Studies</h3><p>Explore Arabic foundations and essential Islamic knowledge in engaging lessons built for English speakers.</p><a href="register.html">Start learning <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i></a></article></div>
+        <div class="col-md-4"><article class="program-card"><div class="program-icon"><i class="fa-solid fa-book-quran" aria-hidden="true"></i></div><h3>Quran Recitation &amp; Tajweed</h3><p>Improve pronunciation, fluency, and beautiful recitation through Mushaf practice and clear Tajweed primers in a supportive one-to-one lesson plan. Materials are guided live with the tutor.</p><a href="register.html">Start learning <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i></a></article></div>
+        <div class="col-md-4"><article class="program-card"><div class="program-icon"><i class="fa-solid fa-brain" aria-hidden="true"></i></div><h3>Quran Memorization (Hifz)</h3><p>Memorize with an age-appropriate routine, Hifz tracking, regular revision, and a tutor who keeps motivation high. Materials are guided live with the tutor.</p><a href="register.html">Start learning <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i></a></article></div>
+        <div class="col-md-4"><article class="program-card"><div class="program-icon"><i class="fa-solid fa-language" aria-hidden="true"></i></div><h3>Arabic &amp; Islamic Studies</h3><p>Explore Arabic foundations and essential Islamic knowledge through structured, engaging lessons built for English speakers. Materials are guided live with the tutor.</p><a href="register.html">Start learning <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i></a></article></div>
+        <div class="col-md-4"><article class="program-card"><div class="program-icon"><i class="fa-solid fa-spell-check" aria-hidden="true"></i></div><h3>Noorani Qaida</h3><p>Build confidence from the first letters with a step-by-step foundation in Arabic sounds, vowel marks, joining, and accurate Qur’an reading. Materials are guided live with the tutor.</p><a href="register.html">Start learning <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i></a></article></div>
+        <div class="col-md-4"><article class="program-card"><div class="program-icon"><i class="fa-solid fa-book-open" aria-hidden="true"></i></div><h3>Mushaf &amp; Guided Recitation</h3><p>Strengthen reading accuracy and steady fluency with selected surahs, attentive correction, and practical recitation materials. Materials are guided live with the tutor.</p><a href="register.html">Start learning <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i></a></article></div>
+        <div class="col-md-4"><article class="program-card"><div class="program-icon"><i class="fa-solid fa-star-and-crescent" aria-hidden="true"></i></div><h3>Islamic Foundations</h3><p>Learn essential beliefs, worship, manners, prophetic stories, and everyday Islamic values through age-appropriate guided materials. Materials are guided live with the tutor.</p><a href="register.html">Start learning <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i></a></article></div>
       </div>
     </div>
   </section>
