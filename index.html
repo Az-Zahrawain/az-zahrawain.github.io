@@ -265,6 +265,12 @@
     .testimonial-card blockquote { margin: .4rem 0 1.45rem; color: var(--ink); font-size: .95rem; line-height: 1.75; }
     .testimonial-reviewer { margin: 0 0 .35rem; color: var(--sage-dark); font-family: "Montserrat", sans-serif; font-size: .82rem; font-weight: 800; }
     .testimonial-location { display: inline-flex; align-items: center; gap: .35rem; padding: .3rem .65rem; color: var(--sage); background: var(--sage-soft); border-radius: 999px; font-size: .72rem; font-weight: 700; }
+    .testimonial-student { display: flex; align-items: center; gap: .7rem; margin-bottom: .45rem; }
+    .testimonial-avatar { display: grid; place-items: center; flex: 0 0 46px; width: 46px; height: 46px; overflow: hidden; color: var(--gold-light); background: var(--sage-dark); border: 2px solid var(--gold-light); border-radius: 50%; font-family: "Montserrat", sans-serif; font-size: .9rem; font-weight: 800; }
+    .testimonial-avatar img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+    .testimonial-avatar .avatar-fallback { display: none; }
+    .testimonial-avatar.image-failed img { display: none; }
+    .testimonial-avatar.image-failed .avatar-fallback { display: grid; place-items: center; width: 100%; height: 100%; }
     .testimonial-nav { display: grid; place-items: center; flex: 0 0 42px; width: 42px; height: 42px; color: var(--sage-dark); background: var(--white); border: 1px solid rgba(212,175,55,.45); border-radius: 50%; box-shadow: 0 5px 15px rgba(18,49,23,.08); transition: color .2s ease, background .2s ease, transform .2s ease; }
     .testimonial-nav:hover, .testimonial-nav:focus-visible { color: var(--sage-dark); background: var(--gold-light); transform: translateY(-2px); }
     .testimonial-counter { margin: 1.25rem 0 0; color: var(--sage-dark); font-family: "Montserrat", sans-serif; font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-align: center; }
@@ -618,26 +624,30 @@
       <div class="testimonial-deck-wrap" aria-label="Testimonials carousel">
         <button class="testimonial-nav" type="button" id="testimonialPrev" aria-label="Previous testimonial"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
         <div class="testimonial-deck" id="testimonialDeck">
-          <article class="testimonial-card is-active" data-testimonial-index="0" tabindex="0" role="button" aria-label="Read testimonial 1 of 4">
+          <article class="testimonial-card is-active" data-testimonial-index="0" tabindex="0" role="button" aria-label="Read testimonial 1 of 5">
             <div><span class="testimonial-quote-mark" aria-hidden="true">“</span><blockquote>“The patience of the tutors is remarkable. My 8-year-old was struggling to stay focused online, but his teacher made every lesson engaging and encouraging. He now looks forward to reciting his Qur’an every week.”</blockquote></div>
             <div><p class="testimonial-reviewer">Sarah M. (Parent of 2 students)</p><span class="testimonial-location">United Kingdom</span></div>
           </article>
-          <article class="testimonial-card" data-testimonial-index="1" tabindex="0" role="button" aria-label="Read testimonial 2 of 4">
+          <article class="testimonial-card" data-testimonial-index="1" tabindex="0" role="button" aria-label="Read testimonial 2 of 5">
             <div><span class="testimonial-quote-mark" aria-hidden="true">“</span><blockquote>“Finding reliable, certified tutors who understand how to teach children in Western time zones was tough until we found Az-Zahrawain. The 1-on-1 personalized attention and flexible schedule fits our family perfectly.”</blockquote></div>
             <div><p class="testimonial-reviewer">Ahmed K. (Parent)</p><span class="testimonial-location">United States</span></div>
           </article>
-          <article class="testimonial-card" data-testimonial-index="2" tabindex="0" role="button" aria-label="Read testimonial 3 of 4">
+          <article class="testimonial-card" data-testimonial-index="2" tabindex="0" role="button" aria-label="Read testimonial 3 of 5">
             <div><span class="testimonial-quote-mark" aria-hidden="true">“</span><blockquote>“A wonderful learning environment! My children are learning proper Arabic pronunciation and Qur’an memorization with proper tajweed. The teachers are certified, professional, and genuinely caring.”</blockquote></div>
             <div><p class="testimonial-reviewer">Layla R. (Parent)</p><span class="testimonial-location">Canada</span></div>
           </article>
-          <article class="testimonial-card" data-testimonial-index="3" tabindex="0" role="button" aria-label="Read testimonial 4 of 4">
+          <article class="testimonial-card" data-testimonial-index="3" tabindex="0" role="button" aria-label="Read testimonial 4 of 5">
             <div><span class="testimonial-quote-mark" aria-hidden="true">“</span><blockquote>“Great Quran academy with amazing teachers who are patient and helpful. They make learning and memorizing the Quran easy and enjoyable.”</blockquote></div>
             <div><p class="testimonial-reviewer">Othman Ahmed</p><span class="testimonial-location">Ohio, US</span></div>
+          </article>
+          <article class="testimonial-card" data-testimonial-index="4" tabindex="0" role="button" aria-label="Read testimonial 5 of 5">
+            <div><span class="testimonial-quote-mark" aria-hidden="true">“</span><blockquote>“Alhamdulillah, my experience with Az-Zahrawain Academy has been great. My teacher has helped me strengthen my previous Qur’an memorization, memorize six juz, and improve my Tajweed and recitation. His patience, encouragement, and attention to detail have made a huge difference in my progress. I truly appreciate his dedication and the effort he puts into every lesson. I would highly recommend him to anyone looking to improve their relationship with the Qur’an. May Allah reward him for his efforts.”</blockquote></div>
+            <div><div class="testimonial-student"><div class="testimonial-avatar"><img src="assets/Hamza.jpg" alt="Portrait of Hamza, Az-Zahrawain Academy student" loading="lazy" onerror="this.parentElement.classList.add('image-failed')"><span class="avatar-fallback" aria-hidden="true">H</span></div><p class="testimonial-reviewer"><span class="notranslate" translate="no">Hamza</span></p></div><span class="testimonial-location">United States · 6 Juz Memorized</span></div>
           </article>
         </div>
         <button class="testimonial-nav" type="button" id="testimonialNext" aria-label="Next testimonial"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
       </div>
-      <p class="testimonial-counter" id="testimonialCounter" aria-live="polite">1 / 4</p>
+      <p class="testimonial-counter" id="testimonialCounter" aria-live="polite">1 / 5</p>
     </div>
   </section>
   <!-- End Testimonials Section -->
